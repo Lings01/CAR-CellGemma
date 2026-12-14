@@ -1,0 +1,9 @@
+window,external,reason,pairs,patients,cohorts
+d28,False,eligible,90,90,11
+d28,False,no T cells at one or both times,3,3,2
+d28,False,no matched baseline input,7,7,2
+d28,True,eligible,37,37,4
+early_post,False,eligible,34,34,8
+early_post,False,no T cells at one or both times,1,1,1
+early_post,False,no matched baseline input,6,6,1
+early_post,True,eligible,71,71,8

@@ -1,0 +1,13 @@
+window,training,model,comparator,n,differential_gain,lo,hi
+d28,leave_study_out,model,carry,36,0.002124651035,-0.02958808375,0.03201215381
+d28,leave_study_out,model,baseline,36,0.007473078569,-0.01599450134,0.03121366777
+d28,leave_study_out,augmented,baseline,36,-0.002989871453,-0.009069808864,0.002900049642
+d28,internal_only,model,carry,36,0.002124651035,-0.02908875283,0.0318023005
+d28,internal_only,model,baseline,36,0.009396261429,-0.01457949804,0.03307420742
+d28,internal_only,augmented,baseline,36,-0.002924453989,-0.009544775499,0.003444497948
+early_post,leave_study_out,model,carry,68,0.006334499809,-0.01663839545,0.02879822343
+early_post,leave_study_out,model,baseline,68,0.0120354948,-0.002125259494,0.02629050735
+early_post,leave_study_out,augmented,baseline,68,0.004145730559,-0.002008952332,0.01066467052
+early_post,internal_only,model,carry,68,0.006334499809,-0.01726721392,0.02825581448
+early_post,internal_only,model,baseline,68,0.009905118255,-0.006245960911,0.02719252337
+early_post,internal_only,augmented,baseline,68,-0.00341471932,-0.01029244423,0.003336583356

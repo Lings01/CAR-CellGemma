@@ -1,0 +1,27 @@
+Cohort_ID,Study_MD,Study_Plain,Accession,Disease_Target,Baseline_Pts,Eval_Role_Endpoints,Is_Axis3,Is_Blind_Axis4,N_Resp,N_CR,N_PFS,N_LM21_Resp,N_LM21_Surv,N_LM35_Surv
+GSE197268,"Haradhvala et al., 2022^1^","Haradhvala et al., 2022",GSE197268,DLBCL (CD19),32,"Blind (Axes 3 & 4): 32 resp, 32 CR, 32 PFS, 29 D21-LM",True,True,32,32,32,29,29,0
+GSE290722,"Cheloni et al., 2025^37^","Cheloni et al., 2025",GSE290722,DLBCL (CD19),32,"Blind (Axes 3 & 4): 29 resp, 29 CR, 29 PFS, 17 D35-LM",True,True,29,29,29,0,0,17
+GSE223071,"Heczey et al., 2023^57^","Heczey et al., 2023",GSE223071,Neuroblastoma (GD2),11,"Blind (Axes 3 & 4): 11 resp, 7 D21-LM",True,True,11,0,0,7,0,0
+GSE253352,"Steffin et al., 2025^4^","Steffin et al., 2025",GSE253352,HCC / solid (GPC3),11,"Blind (Axes 3 & 4): 11 resp, 8 D21-LM",True,True,11,0,0,8,0,0
+GSE210079,"Dhodapkar et al., 2022^9^","Dhodapkar et al., 2022",GSE210079,MM (BCMA),6,"Blind (Axes 3 & 4): 5 resp, 5 CR, 6 PFS, 4 D35-LM",True,True,5,5,6,0,0,4
+GSE235760,"Guerrero-Murillo et al., 2024^39^","Guerrero-Murillo et al., 2024",GSE235760,B-ALL (CD19),5,"Blind (Axes 3 & 4): 5 resp, 5 CR, 5 PFS, 5 D21-LM",True,True,5,5,5,5,5,0
+GSE294601,"Geyer et al., 2025^59^","Geyer et al., 2025",GSE294601,AML (CD371),5,"Blind (Axes 3 & 4): 5 resp, 5 CR, 3 D21-LM",True,True,5,5,0,3,0,0
+GSE246490,"Frigault et al., 2025^58^","Frigault et al., 2025",GSE246490,DLBCL (CD19),10,Blind (Axis 3): longitudinal shifts,True,False,0,0,0,0,0,0
+GSE261235,"Wang et al., 2025^60^","Wang et al., 2025",GSE261235,Pediatric CNS (IL-13Rα2),5,Blind (Axis 3): longitudinal shifts,True,False,0,0,0,0,0,0
+GSE304878,"Wang et al., 2024^5^","Wang et al., 2024",GSE304878,SLE (BCMA/CD19),5,Blind (Axis 3): longitudinal shifts,True,False,0,0,0,0,0,0
+GSE324824,"Fischbach et al., 2026^61^","Fischbach et al., 2026",GSE324824,MS (CD19),4,Blind (Axis 3): longitudinal shifts,True,False,0,0,0,0,0,0
+GSE267097,"Gurevich-Shapiro et al., 2025^52^","Gurevich-Shapiro et al., 2025",GSE267097,DLBCL (CD19),57,Blind (Axis 4): 57 resp,False,True,57,0,0,0,0,0
+GSE297676,"Yu et al., 2025^62^","Yu et al., 2025",GSE297676,DLBCL (CD19),57,Blind (Axis 4): 57 resp,False,True,57,0,0,0,0,0
+GSE255850,"Brown et al., 2024^63^","Brown et al., 2024",GSE255850,GBM (IL-13Rα2),28,"Blind (Axis 4): 26 resp, 26 CR, 26 PFS",False,True,26,26,26,0,0,0
+GSE241783,"Li et al., 2023^36^","Li et al., 2023",GSE241783,DLBCL / B-NHL (CD19),59,"Blind (Axis 4): 23 resp, 23 CR",False,True,23,23,0,0,0,0
+GSE274187,"Ledergor et al., 2024^53^","Ledergor et al., 2024",GSE274187,MM (BCMA),1,"Blind (Axis 4): 1 resp, 1 CR, 1 PFS",False,True,1,1,1,0,0,0
+GSE262072,"Bai et al., 2024^2^","Bai et al., 2024",GSE262072,B-ALL (CD19),82,"Internal LOCO (Axis 4): 82 resp, 82 CR, 76 PFS",False,False,82,82,76,0,0,0
+Zenodo14732727,"Rade et al., 2025^3^","Rade et al., 2025",Zenodo14732727,MM (BCMA),53,"Internal LOCO (Axis 4): 53 resp, 53 CR, 53 PFS, 38 D35-LM",False,False,53,53,53,0,0,38
+GSE230033,"Frede et al., 2025^38^","Frede et al., 2025",GSE230033,MM (BCMA),17,"Internal LOCO (Axis 4): 17 resp, 17 CR",False,False,17,17,0,0,0,0
+GSE217245,"Friedrich et al., 2023^64^","Friedrich et al., 2023",GSE217245,MM (BCMA/GPRC5D),17,Internal LOCO (Axis 4): 9 resp,False,False,9,0,0,0,0,0
+GSE271915,"Yang et al., 2024^54^","Yang et al., 2024",GSE271915,MM (BCMA),7,"Internal LOCO (Axis 4): 7 resp, 7 CR, 7 PFS, 7 D35-LM",False,False,7,7,7,0,0,7
+GSE290061,"Jordana-Urriza et al., 2026^55^","Jordana-Urriza et al., 2026",GSE290061,MM (BCMA),3,"Internal LOCO (Axis 4): 3 resp, 3 CR, 1 PFS, 1 D35-LM",False,False,3,3,1,0,0,1
+GSE296419,"Freeburg et al., 2026^65^","Freeburg et al., 2026",GSE296419,GBM (EGFR/IL-13Rα2),18,"Internal LOCO (Axis 4): 2 resp, 2 PFS, 2 D21-LM, 2 D35-LM",False,False,2,0,2,2,2,2
+GSE301286,"Lee et al., 2026^66^","Lee et al., 2026",GSE301286,MM (GPRC5D),2,"Internal LOCO (Axis 4): 2 resp, 2 CR, 2 PFS",False,False,2,2,2,0,0,0
+GSE283144,"Braun et al., 2025^67^","Braun et al., 2025",GSE283144,MM / PTCL (BCMA/GPRC5D),1,"Internal LOCO (Axis 4): 1 resp, 1 CR, 1 PFS",False,False,1,1,1,0,0,0
+GSE153697,"Rabilloud et al., 2021^56^","Rabilloud et al., 2021",GSE153697,B-ALL (CD19),1,"Internal LOCO (Axis 4): 1 resp, 1 CR, 1 PFS",False,False,1,1,1,0,0,0

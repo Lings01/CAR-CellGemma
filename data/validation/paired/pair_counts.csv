@@ -1,0 +1,46 @@
+window,external,cohort_id,baseline_timepoint,baseline_compartment_type,post_compartment_type,reason,pairs
+d28,False,E-MTAB-14549,pre,PBMC,PBMC,eligible,2
+d28,False,E-MTAB-14549,pre,PBMC,PBMC,no matched baseline input,1
+d28,False,GSE151310,infusion,IP,PBMC,eligible,1
+d28,False,GSE164551,pre,BMMC,BMMC,eligible,1
+d28,False,GSE207192,pre,PBMC,PBMC,eligible,6
+d28,False,GSE224550,pre,PBMC,PBMC,eligible,3
+d28,False,GSE230033,pre,BMMC,BMMC,eligible,5
+d28,False,GSE230033,pre,BMMC,PBMC,eligible,3
+d28,False,GSE230033,pre,PBMC,BMMC,eligible,3
+d28,False,GSE230033,pre,PBMC,PBMC,eligible,6
+d28,False,GSE263931,pre,PBMC,PBMC,eligible,7
+d28,False,GSE271915,pre,BMMC,BMMC,eligible,7
+d28,False,GSE290061,infusion,IP,PBMC,eligible,3
+d28,False,GSE296419,pre,Tumor_Biopsy,Tumor_Biopsy,eligible,1
+d28,False,GSE296419,pre,Tumor_Biopsy,Tumor_Biopsy,no T cells at one or both times,1
+d28,False,GSE296419,pre,Tumor_Biopsy,Tumor_Biopsy,no matched baseline input,6
+d28,False,Zenodo14732727,pre,BMMC,BMMC,eligible,42
+d28,False,Zenodo14732727,pre,BMMC,BMMC,no T cells at one or both times,2
+d28,True,GSE210079,pre,BMMC,BMMC,eligible,4
+d28,True,GSE290722,pre,PBMC,PBMC,eligible,27
+d28,True,GSE294601,pre,PBMC,PBMC,eligible,1
+d28,True,GSE304878,pre,PBMC,PBMC,eligible,5
+early_post,False,GSE143317,pre,BMMC,BMMC,eligible,1
+early_post,False,GSE151310,infusion,IP,PBMC,eligible,1
+early_post,False,GSE164551,pre,BMMC,BMMC,eligible,1
+early_post,False,GSE207192,pre,PBMC,PBMC,eligible,6
+early_post,False,GSE224550,pre,PBMC,PBMC,eligible,2
+early_post,False,GSE266486,infusion,IP,PBMC,eligible,5
+early_post,False,GSE273170,infusion,IP,PBMC,eligible,2
+early_post,False,GSE273170,pre,PBMC,PBMC,eligible,5
+early_post,False,GSE296419,pre,Tumor_Biopsy,Tumor_Biopsy,eligible,11
+early_post,False,GSE296419,pre,Tumor_Biopsy,Tumor_Biopsy,no T cells at one or both times,1
+early_post,False,GSE296419,pre,Tumor_Biopsy,Tumor_Biopsy,no matched baseline input,6
+early_post,True,GSE197268,infusion,IP,PBMC,eligible,9
+early_post,True,GSE197268,pre,PBMC,PBMC,eligible,20
+early_post,True,GSE223071,infusion,IP,PBMC,eligible,7
+early_post,True,GSE235760,infusion,IP,PBMC,eligible,5
+early_post,True,GSE246490,infusion,IP,PBMC,eligible,10
+early_post,True,GSE253352,infusion,IP,Tumor_Biopsy,eligible,8
+early_post,True,GSE261235,infusion,IP,Tumor_Biopsy,eligible,3
+early_post,True,GSE261235,pre,PBMC,PBMC,eligible,1
+early_post,True,GSE261235,pre,Tumor_Biopsy,PBMC,eligible,1
+early_post,True,GSE294601,pre,PBMC,PBMC,eligible,3
+early_post,True,GSE324824,pre,PBMC,PBMC,eligible,1
+early_post,True,GSE324824,pre,PBMC,Tumor_Biopsy,eligible,3

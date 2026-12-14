@@ -1,0 +1,103 @@
+Cohort_ID,Study,Journal,Domain,Is_Clinical,Disease_or_System,QC_Cells,Measured_Genes,Gene_Coverage_Pct,Patients_or_Donors,Split_Role,Raw_Split_Role
+GSE262072,"Bai et al., 2024",Nature,Clinical CD19 / heme CAR-T,True,B-ALL (CD19),695819,19546,96.4,88,Train / Internal,train
+GSE241783,"Li et al., 2023",Cancer Cell,Clinical CD19 / heme CAR-T,True,DLBCL / B-NHL (CD19),512410,19774,97.5,59,Train / Internal,train
+GSE197268,"Haradhvala et al., 2022",Nat. Med.,Clinical CD19 / heme CAR-T,True,DLBCL (CD19),490381,19777,97.5,32,Blind external (Axis 3 / 4),test_loco
+GSE290722,"Cheloni et al., 2025",Nat. Commun.,Clinical CD19 / heme CAR-T,True,DLBCL (CD19),405775,19546,96.4,32,Blind external (Axis 3 / 4),test_loco
+GSE294601,"Geyer et al., 2025",Blood,Clinical CD19 / heme CAR-T,True,AML (CD371-IL18),234289,19546,96.4,5,Blind external (Axis 3 / 4),test_loco
+GSE306092,"Marcoux et al., 2026",Blood,Clinical CD19 / heme CAR-T,True,B-NHL (CD20),189513,18036,89.0,10,Blind external (Axis 4),test_loco
+GSE263931,"Wilhelm et al., 2024",JCI Insight,Clinical CD19 / heme CAR-T,True,SLE (CD19),172446,19546,96.4,7,Train / Internal,train
+GSE246490,"Frigault et al., 2025",Blood Adv.,Clinical CD19 / heme CAR-T,True,DLBCL (CD19 + anakinra),169520,19774,97.5,15,Blind external (Axis 3 / 4),test_loco
+GSE324824,"Fischbach et al., 2026",GEO (UKE Hamburg),Clinical CD19 / heme CAR-T,True,Multiple sclerosis (CD19),136067,19718,97.3,4,Blind external (Axis 3 / 4),test_loco
+GSE275947,"Herzberg et al., 2025",J. Immunother. Cancer,Clinical CD19 / heme CAR-T,True,B-NHL (CD19),135234,19546,96.4,12,Train / Internal,train
+GSE216005,"Strati et al., 2023",Cell Rep. Med.,Clinical CD19 / heme CAR-T,True,DLBCL (CD19),125571,19546,96.4,22,Train / Internal,train
+GSE267097,"Gurevich-Shapiro et al., 2025",Cancer Res.,Clinical CD19 / heme CAR-T,True,DLBCL (CD19),107801,17190,84.8,68,Train / Internal,train
+GSE295634,"Wang et al., 2026",GEO (PLA Gen. Hosp.),Clinical CD19 / heme CAR-T,True,NHL (CD19),97943,19862,98.0,11,Train / Internal,train
+GSE224550,"Louie et al., 2023",Nat. Commun.,Clinical CD19 / heme CAR-T,True,B-ALL / B-NHL (CD19),95512,19462,96.0,4,Train / Internal,train
+E-MTAB-14549,"Ponzo et al., 2025",J. Immunother. Cancer,Clinical CD19 / heme CAR-T,True,B-ALL (CD19),93693,19462,96.0,3,Train / Internal,train
+GSE273170,"Maurer et al., 2024",Blood,Clinical CD19 / heme CAR-T,True,DLBCL (CD19),93343,19546,96.4,10,Train / Internal,train
+GSE297676,"Yu et al., 2025",J. Immunother. Cancer,Clinical CD19 / heme CAR-T,True,DLBCL (CD19 axi-/tisa-cel),92733,15823,78.0,57,Train / Internal,train
+GSE207192,"Cao et al., 2025",Nat. Commun.,Clinical CD19 / heme CAR-T,True,DLBCL (CD19),78790,19462,96.0,7,Train / Internal,train
+GSE266486,"Kaminski et al., 2024",Blood,Clinical CD19 / heme CAR-T,True,DLBCL (CD19),68778,19766,97.5,6,Train / Internal,train
+GSE309375,"Diorio et al., 2026",J. Immunother. Cancer,Clinical CD19 / heme CAR-T,True,B-ALL (CD19/CD22),62685,19546,96.4,16,Train / Internal,train
+GSE125881,"Sheih et al., 2020",Nat. Commun.,Clinical CD19 / heme CAR-T,True,B-ALL / CLL / NHL (CD19),62167,14414,71.1,16,Train / Internal,train
+GSE311890,"Paruzzo et al., 2026",Nat. Med.,Clinical CD19 / heme CAR-T,True,B-cell lymphoma (CD19),49480,19581,96.6,1,Train / Internal,train
+GSE235760,"Guerrero-Murillo et al., 2024",Cell Rep. Med.,Clinical CD19 / heme CAR-T,True,B-ALL (CD19),48607,19462,96.0,5,Blind external (Axis 3 / 4),test_loco
+GSE168940,"Good et al., 2022",Nat. Med.,Clinical CD19 / heme CAR-T,True,DLBCL (CD19),6316,16881,83.3,9,Train / Internal,train
+GSE153697,"Rabilloud et al., 2021",Nat. Commun.,Clinical CD19 / heme CAR-T,True,B-ALL (CD19),2919,14770,72.9,1,Train / Internal,train
+GSE224915,"Banerjee et al., 2025",GEO (MD Anderson),Clinical CD19 / heme CAR-T,True,B-cell malignancy (CD19),171,19823,97.8,2,Train / Internal,train
+Zenodo14732727,"Rade et al., 2025",Cancer Cell,Clinical BCMA / GPRC5D,True,MM (BCMA),437306,19546,96.4,57,Train / Internal,train
+GSE322796,"Kethidi et al., 2026",Nat. Med.,Clinical BCMA / GPRC5D,True,MM (BCMA),186257,19546,96.4,23,Train / Internal,train
+GSE271915,"Yang et al., 2024",Clin. Cancer Res.,Clinical BCMA / GPRC5D,True,MM (BCMA),159709,16639,82.1,7,Train / Internal,train
+GSE210079,"Dhodapkar et al., 2022",Blood Cancer Discov.,Clinical BCMA / GPRC5D,True,MM (BCMA),155794,19546,96.4,11,Blind external (Axis 3 / 4),test_loco
+GSE217245,"Friedrich et al., 2023",Cancer Cell,Clinical BCMA / GPRC5D,True,MM (BCMA/GPRC5D),114292,19457,96.0,18,Train / Internal,train
+GSE309403,"Ho et al., 2026",Nat. Med.,Clinical BCMA / GPRC5D,True,MM (BCMA),105225,19718,97.3,4,Train / Internal,train
+GSE304878,"Wang et al., 2024",Ann. Rheum. Dis.,Clinical BCMA / GPRC5D,True,SLE (BCMA/CD19),98650,19546,96.4,5,Blind external (Axis 3 / 4),test_loco
+GSE288357,"Cheung et al., 2026",GEO (Würzburg),Clinical BCMA / GPRC5D,True,MM (BCMA),98329,19751,97.4,17,Train / Internal,train
+GSE290061,"Jordana-Urriza et al., 2026",Blood Neoplasia,Clinical BCMA / GPRC5D,True,MM (BCMA),73171,19462,96.0,3,Train / Internal,train
+GSE274187,"Ledergor et al., 2024",Blood Adv.,Clinical BCMA / GPRC5D,True,MM (BCMA),63870,19462,96.0,3,Train / Internal,train
+GSE151310,"Li et al., 2021",Mol. Ther.,Clinical BCMA / GPRC5D,True,Plasma cell leukemia (BCMA),56646,14183,70.0,1,Train / Internal,train
+GSE345979,"Jallouk et al., 2026",Cancer Discov.,Clinical BCMA / GPRC5D,True,LBCL / MM (allo CD19/BCMA),53432,19819,97.8,3,Blind external (Axis 4),test_loco
+GSE230033,"Frede et al., 2025",Leukemia,Clinical BCMA / GPRC5D,True,MM (BCMA),47017,19084,94.1,26,Train / Internal,train
+GSE330627,"Herrera et al., 2026",Nat. Commun.,Clinical BCMA / GPRC5D,True,MM (BCMA),36070,19546,96.4,4,Train / Internal,train
+GSE164551,"Samur et al., 2021",Nat. Commun.,Clinical BCMA / GPRC5D,True,MM (BCMA),25387,19462,96.0,2,Train / Internal,train
+GSE301286,"Lee et al., 2026",Nat. Med.,Clinical BCMA / GPRC5D,True,MM (GPRC5D),17224,19457,96.0,2,Train / Internal,train
+GSE283144,"Braun et al., 2025",Nat. Med.,Clinical BCMA / GPRC5D,True,MM / PTCL (BCMA/GPRC5D),15115,19546,96.4,1,Train / Internal,train
+GSE298012,"Atanackovic et al., 2025",Nat. Commun.,Clinical BCMA / GPRC5D,True,MM (BCMA),10731,19546,96.4,1,Train / Internal,train
+GSE143317,"Da Vià et al., 2021",Nat. Med.,Clinical BCMA / GPRC5D,True,MM (BCMA),5577,19462,96.0,1,Train / Internal,train
+GSE226335,"Lee et al., 2023",Nat. Med.,Clinical BCMA / GPRC5D,True,MM (BCMA),3831,19462,96.0,2,Train / Internal,train
+GSE296419,"Freeburg et al., 2026",Cell,Clinical solid-tumor CAR-T,True,GBM (EGFR/IL-13Rα2),583325,19546,96.4,18,Train / Internal,train
+GSE255850,"Brown et al., 2024",Nat. Med.,Clinical solid-tumor CAR-T,True,GBM (IL-13Rα2),493884,19628,96.8,29,Blind external (Axis 4),test_loco
+GSE261235,"Wang et al., 2025",GEO (City of Hope),Clinical solid-tumor CAR-T,True,Pediatric CNS tumor (IL-13Rα2),208646,19628,96.8,6,Blind external (Axis 3 / 4),test_loco
+GSE223071,"Heczey et al., 2023",Nat. Med.,Clinical solid-tumor CAR-T,True,Neuroblastoma (GD2 CAR-NKT),124514,14857,73.3,12,Blind external (Axis 3 / 4),test_loco
+GSE284343,"Li et al., 2025",Nat. Med.,Clinical solid-tumor CAR-T,True,Neuroblastoma (GD2),61662,19718,97.3,3,Train / Internal,train
+GSE253352,"Steffin et al., 2025",Nature,Clinical solid-tumor CAR-T,True,HCC / solid tumors (GPC3),27309,17698,87.3,11,Blind external (Axis 3 / 4),test_loco
+GSE249316,"Degagne et al., 2024",Cancer Immunol. Res.,Primary T/CAR CRISPR,False,Allogeneic BCMA CAR-T CRISPR KI/KO,144512,19635,96.8,3,Blind external (Axis 1),test_loco
+GSE314342,"Zhu et al., 2026",Cell,Primary T/CAR CRISPR,False,Primary CD4+ T (CRISPRi),131928,18085,89.2,4,Train / Internal,train
+GSE218985,"McCutcheon et al., 2023",Nat. Genet.,Primary T/CAR CRISPR,False,Primary CD8+ T orthogonal CRISPRa/i,126632,19546,96.4,3,Train / Internal,train
+GSE190604,"Schmidt et al., 2022",Science,Primary T/CAR CRISPR,False,Primary T cells (CRISPRa),92273,19546,96.4,1,Train / Internal,train
+GSE244028,"López-Cobo et al., 2024",Cancer Discov.,Primary T/CAR CRISPR,False,CAR-T SUV39H1 KO,91504,19462,96.0,3,Train / Internal,train
+GSE298054,"Xie et al., 2025",GEO (Southern Med. Univ.),Primary T/CAR CRISPR,False,CAR-NK CISH-locus IL-15 knock-in,67009,18876,93.1,3,Train / Internal,train
+GSE232822,"Blaeschke et al., 2023",Cell,Primary T/CAR CRISPR,False,Primary T ModPoKI knock-in,54934,14772,72.9,2,Train / Internal,train
+GSE339293,"Malhotra et al., 2026",GEO (AstraZeneca),Primary T/CAR CRISPR,False,BCMA universal CAR-T anti-senescence KI,53271,19546,96.4,4,Blind external (Axis 1),test_loco
+GSE143417,"Roth et al., 2020",Cell,Primary T/CAR CRISPR,False,Primary T pooled knock-in (PoKI),52513,16091,79.4,3,Train / Internal,train
+GSE119450,"Shifrut et al., 2018",Cell,Primary T/CAR CRISPR,False,Primary CD8+ T CROP-seq,52181,18894,93.2,2,Train / Internal,train
+GSE189924,"Good et al., 2021",Cell,Primary T/CAR CRISPR,False,CAR-T ID3/SOX4 KO,20264,19462,96.0,2,Train / Internal,train
+GSE302504,"Knudsen et al., 2025",Nature,Primary T/CAR CRISPR,False,MM BCMA CAR-T CRISPR KO,18680,19549,96.4,1,Blind external (Axis 1),test_loco
+GSE309799,"Yang et al., 2026",Nature,Primary T/CAR CRISPR,False,CAR-NK OR7A10 GPCR OE,10153,19718,97.3,1,Blind external (Axis 1),test_loco
+GSE309443,"Du et al., 2025",Sci. Transl. Med.,Primary T/CAR CRISPR,False,Anti-Lewis-Y CAR-T PTPN2 KO,9768,19546,96.4,1,Blind external (Axis 1),test_loco
+GSE278612,"Fu et al., 2024",J. Clin. Invest.,Primary T/CAR CRISPR,False,CD19 CAR-T ITK KO,6253,19546,96.4,1,Train / Internal,train
+GSE241457,"Nakagawara et al., 2024",J. Immunother. Cancer,Primary T/CAR CRISPR,False,HER2 CAR-T NR4A KO,6033,19546,96.4,1,Train / Internal,train
+GSE272886,"Renauer et al., 2026",GEO (Yale Univ.),Primary T/CAR CRISPR,False,EGFRvIII CAR-T double-KO screen,4860,19457,96.0,1,Blind external (Axis 1),test_loco
+GSE193736,"Legut et al., 2022",Nature,Primary T/CAR CRISPR,False,Primary T genome-scale ORF OE,4312,19457,96.0,1,Train / Internal,train
+GSE252998,"Ishikawa et al., 2026",Mol. Ther.,Primary T/CAR CRISPR,False,iPSC-T IL-15/IL-21 knock-in,1226,19546,96.4,2,Train / Internal,train
+GSE279945,"Szalata et al., 2024",NeurIPS / Open Problems,Tumor sensitization / drug,False,Human PBMC OP3 144-drug screen,298083,13971,68.9,3,Train / Internal,train
+E-MTAB-13204,"Dufva et al., 2023",Immunity,Tumor sensitization / drug,False,Blood cancer CROP-seq (NK/T),226689,19648,96.9,2,Train / Internal,train
+SCP1064_FrangiehIzar2021,"Frangieh et al., 2021",Nat. Genet.,Tumor sensitization / drug,False,Melanoma Perturb-CITE-seq,218331,16456,81.2,1,Train / Internal,train
+GSE244180,"Tay et al., 2024",GEO (Harvard Univ.),Tumor sensitization / drug,False,Ikaros degradation anti-exhaustion,84685,18438,91.0,4,Blind external (Axis 1),test_loco
+GSE272474,"Du et al., 2024",GEO (City of Hope),Tumor sensitization / drug,False,MM BCMA CAR-T + TAK-981,78533,19546,96.4,2,Train / Internal,train
+GSE288434,"Aboelella et al., 2026",Signal Transduct. Target. Ther.,Tumor sensitization / drug,False,CD19 CAR-T BCL-2 targeting,59507,19546,96.4,3,Train / Internal,train
+GSE111014,"Rendeiro et al., 2020",Nat. Commun.,Tumor sensitization / drug,False,CLL longitudinal ibrutinib PBMC,40294,18888,93.2,4,Train / Internal,train
+GSE153056,"Papalexi et al., 2021",Nat. Genet.,Tumor sensitization / drug,False,THP-1 ECCITE-seq checkpoints,37424,13970,68.9,10,Blind external (Axis 1),test_loco
+GSE301717,"Zhao et al., 2026",GEO (BMS),Tumor sensitization / drug,False,MM T-cell mezigdomide reinvigoration,36233,19546,96.4,4,Train / Internal,train
+GSE274905,"Dini et al., 2025",Nat. Chem. Biol.,Tumor sensitization / drug,False,Ovarian multiplex pharmacotranscriptomics,35433,18361,90.6,3,Blind external (Axis 1),test_loco
+GSE161195,"Cohen et al., 2021",Nat. Med.,Tumor sensitization / drug,False,RRMM longitudinal DARA-KRD,31631,19313,95.3,1,Blind external (Axis 1),test_loco
+GSE354023,"Rausch et al., 2026",GEO (UMC Mainz),Tumor sensitization / drug,False,AML menin inhibition + CLEC12A CAR,21805,18454,91.0,4,Blind external (Axis 1),test_loco
+GSE195814,"Lee et al., 2022",Cancer Discov.,Tumor sensitization / drug,False,CD19 CAR-T + BCL-2 modulation,13818,19546,96.4,1,Blind external (Axis 1),test_loco
+GSE263256,"Chan et al., 2024",Nature,Exhaustion / FOXO1 / cyto.,False,HER2 CAR-T FOXO1 OE,70517,19546,96.4,1,Blind external (Axis 1),test_loco
+S-BSST2978,"Cano-Gamez et al., 2020",Nat. Commun.,Exhaustion / FOXO1 / cyto.,False,Primary CD4+ T cytokines,43112,15034,74.2,4,Train / Internal,train
+GSE349791,"Nabar et al., 2026",GEO (Univ. Penn.),Exhaustion / FOXO1 / cyto.,False,huCART19 intermittent restimulation,36261,19806,97.7,2,Blind external (Axis 1),test_loco
+GSE160174,"Good et al., 2021",Cell,Exhaustion / FOXO1 / cyto.,False,Chronic stim. CAR-T exhaustion,21035,19462,96.0,3,Train / Internal,train
+GSE263156,"Doan et al., 2024",Nature,Exhaustion / FOXO1 / cyto.,False,GD2 CAR-T FOXO1 OE,15896,19546,96.4,1,Train / Internal,train
+GSE305987,"Deng et al., 2025",bioRxiv,CAR construct screens,False,B7-H3 CAR tonic signaling code (DMG),107273,19546,96.4,1,Blind external (Axis 1),test_loco
+GSE216286,"Tousley et al., 2023",Nature,CAR construct screens,False,Logic-gated signaling CAR-T,70669,19457,96.0,5,Train / Internal,train
+GSE262686,"Castellanos-Rueda et al., 2025",Sci. Adv.,CAR construct screens,False,Combinatorial CAR signaling library,58949,19546,96.4,2,Train / Internal,train
+GSE310399,"Lareau et al., 2026",GEO (MSKCC),CAR construct screens,False,BCMA/CD22 de novo CAR designs,56014,19718,97.3,1,Train / Internal,train
+GSE228127,"Tian et al., 2024",Nat. Commun.,CAR construct screens,False,FGFR4/CD276 dual CAR-T (RMS),50369,19546,96.4,1,Train / Internal,train
+GSE234347,"Zhou et al., 2023",Nat. Immunol.,CAR construct screens,False,CD19 CAR CTLA-4 tail fusion,49095,19546,96.4,8,Train / Internal,train
+GSE313971,"DeGolier et al., 2026",Mol. Ther.,CAR construct screens,False,CD22 CAR antigen-binding redesign,46820,19718,97.3,2,Train / Internal,train
+GSE351007,"Reynolds et al., 2026",GEO (Univ. Utah),CAR construct screens,False,CD19 CAR CD3ζ ITAM diversity,41903,19718,97.3,1,Blind external (Axis 1),test_loco
+GSE259352,"Gordon et al., 2025",J. Immunother. Cancer,CAR construct screens,False,GBM IL-13Rα2 CAR domain screen,21874,19546,96.4,3,Blind external (Axis 1),test_loco
+GSE289201,"Wang et al., 2025",GEO (Nanjing Univ.),CAR construct screens,False,PSMA CAR-M combinatorial domains,16230,19546,96.4,3,Train / Internal,train
+GSE289395,"Shi et al., 2026",Cell,CAR construct screens,False,Chimeric pTα CAR + YBX1 KO,14041,19546,96.4,1,Blind external (Axis 1),test_loco
+GSE179767,"Gordon et al., 2022",Nat. Biomed. Eng.,CAR construct screens,False,CD19 CAR intracellular domain library,7869,19546,96.4,1,Train / Internal,train
+GSE192998,"Labanieh et al., 2022",Cell,CAR construct screens,False,Protease-regulated SNIP CAR-T,7707,12440,61.4,1,Blind external (Axis 1),test_loco

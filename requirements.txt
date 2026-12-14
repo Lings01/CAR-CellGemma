@@ -1,0 +1,20 @@
+# Core deep learning & language-model adaptation
+torch>=2.4.0
+transformers>=4.49.0
+peft>=0.14.0
+safetensors>=0.4.3
+huggingface_hub>=0.25.0
+
+# Single-cell & scientific computing
+anndata>=0.10.0
+scanpy>=1.10.0
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.13.0
+scikit-learn>=1.5.0
+lifelines>=0.29.0
+
+# Visualization & tabular IO
+matplotlib>=3.9.0
+seaborn>=0.13.0
+openpyxl>=3.1.0

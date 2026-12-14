@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS & Editor
+.DS_Store
+~$*.docx
+*.swp
+
+# Large local workspaces, raw single-cell matrices, and model weights
+workspace/
+raw_data/
+external_data/
+models/
+checkpoints/
+figures_out/
+*.h5ad
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.tar.gz
+*.log

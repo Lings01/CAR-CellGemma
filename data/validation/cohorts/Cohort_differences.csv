@@ -1,0 +1,313 @@
+task,cohort,n_transitions,metric,comparator,CAR_CellGemma_mean,comparator_mean,paired_difference
+Held-out perturbations,E-MTAB-13204,2,deg512_bio_spearman,Coexpr-SVD,0.319655,0.31838500000000003,0.0012699999999999934
+Held-out perturbations,GSE119450,2,deg512_bio_spearman,Coexpr-SVD,0.45932500000000004,0.291945,0.16738000000000003
+Held-out perturbations,GSE143417,2,deg512_bio_spearman,Coexpr-SVD,0.55214,0.528315,0.023824999999999985
+Held-out perturbations,GSE153056,7,deg512_bio_spearman,Coexpr-SVD,0.14725714285714284,-0.048934285714285715,0.19619142857142857
+Held-out perturbations,GSE190604,2,deg512_bio_spearman,Coexpr-SVD,0.540255,0.33662499999999995,0.20363000000000006
+Held-out perturbations,GSE192998,2,deg512_bio_spearman,Coexpr-SVD,0.45657000000000003,0.65952,-0.20295
+Held-out perturbations,GSE193736,2,deg512_bio_spearman,Coexpr-SVD,0.4102,0.24013,0.17007
+Held-out perturbations,GSE195814,2,deg512_bio_spearman,Coexpr-SVD,0.177615,0.0671,0.11051499999999999
+Held-out perturbations,GSE218985,4,deg512_bio_spearman,Coexpr-SVD,0.30246249999999997,0.148315,0.1541475
+Held-out perturbations,GSE232822,2,deg512_bio_spearman,Coexpr-SVD,0.627345,0.46065,0.16669500000000004
+Held-out perturbations,GSE244180,2,deg512_bio_spearman,Coexpr-SVD,0.289265,0.06944499999999999,0.21982000000000002
+Held-out perturbations,GSE249316,2,deg512_bio_spearman,Coexpr-SVD,0.42027000000000003,0.23317,0.18710000000000004
+Held-out perturbations,GSE259352,7,deg512_bio_spearman,Coexpr-SVD,0.2405042857142857,0.06215000000000002,0.17835428571428572
+Held-out perturbations,GSE262686,2,deg512_bio_spearman,Coexpr-SVD,0.5936600000000001,0.48150000000000004,0.11216000000000001
+Held-out perturbations,GSE263256,7,deg512_bio_spearman,Coexpr-SVD,0.2294657142857143,0.1578642857142857,0.07160142857142857
+Held-out perturbations,GSE272886,2,deg512_bio_spearman,Coexpr-SVD,0.34914999999999996,0.017385,0.331765
+Held-out perturbations,GSE274905,1,deg512_bio_spearman,Coexpr-SVD,0.04975,0.06182,-0.012069999999999997
+Held-out perturbations,GSE279945,1,deg512_bio_spearman,Coexpr-SVD,0.50356,0.45817,0.045389999999999986
+Held-out perturbations,GSE289201,2,deg512_bio_spearman,Coexpr-SVD,0.7872950000000001,0.7712950000000001,0.016000000000000014
+Held-out perturbations,GSE289395,14,deg512_bio_spearman,Coexpr-SVD,0.3286457142857143,0.14276999999999998,0.18587571428571428
+Held-out perturbations,GSE302504,7,deg512_bio_spearman,Coexpr-SVD,0.36001714285714287,0.08176285714285715,0.2782542857142857
+Held-out perturbations,GSE305987,2,deg512_bio_spearman,Coexpr-SVD,0.309155,0.19918,0.10997500000000002
+Held-out perturbations,GSE309443,6,deg512_bio_spearman,Coexpr-SVD,0.10271000000000001,-0.04848499999999999,0.151195
+Held-out perturbations,GSE309799,2,deg512_bio_spearman,Coexpr-SVD,0.12255,-0.265685,0.388235
+Held-out perturbations,GSE310399,2,deg512_bio_spearman,Coexpr-SVD,0.405625,0.46362499999999995,-0.057999999999999954
+Held-out perturbations,GSE314342,2,deg512_bio_spearman,Coexpr-SVD,0.12475,0.229675,-0.10492499999999999
+Held-out perturbations,GSE339293,2,deg512_bio_spearman,Coexpr-SVD,0.48796,0.40961500000000006,0.07834499999999997
+Held-out perturbations,GSE349791,1,deg512_bio_spearman,Coexpr-SVD,0.31808,0.31045,0.00762999999999997
+Held-out perturbations,GSE351007,2,deg512_bio_spearman,Coexpr-SVD,0.41444000000000003,0.387785,0.026655000000000012
+Held-out perturbations,GSE354023,1,deg512_bio_spearman,Coexpr-SVD,0.31171,0.28865,0.02305999999999997
+Held-out perturbations,SCP1064_FrangiehIzar2021,2,deg512_bio_spearman,Coexpr-SVD,0.34224,0.378985,-0.03674499999999997
+Held-out perturbations,E-MTAB-13204,2,deg512_bio_spearman,Without language,0.319655,0.21265499999999998,0.107
+Held-out perturbations,GSE119450,2,deg512_bio_spearman,Without language,0.45932500000000004,0.404385,0.054940000000000044
+Held-out perturbations,GSE143417,2,deg512_bio_spearman,Without language,0.55214,0.51314,0.03899999999999998
+Held-out perturbations,GSE153056,7,deg512_bio_spearman,Without language,0.14725714285714284,0.17408,-0.02682285714285714
+Held-out perturbations,GSE190604,2,deg512_bio_spearman,Without language,0.540255,0.398505,0.14175000000000004
+Held-out perturbations,GSE192998,2,deg512_bio_spearman,Without language,0.45657000000000003,0.494235,-0.037664999999999976
+Held-out perturbations,GSE193736,2,deg512_bio_spearman,Without language,0.4102,0.26546000000000003,0.14474
+Held-out perturbations,GSE195814,2,deg512_bio_spearman,Without language,0.177615,0.31649,-0.13887499999999997
+Held-out perturbations,GSE218985,4,deg512_bio_spearman,Without language,0.30246249999999997,0.2830125,0.01945000000000001
+Held-out perturbations,GSE232822,2,deg512_bio_spearman,Without language,0.627345,0.43116999999999994,0.19617500000000007
+Held-out perturbations,GSE244180,2,deg512_bio_spearman,Without language,0.289265,0.25431,0.034955
+Held-out perturbations,GSE249316,2,deg512_bio_spearman,Without language,0.42027000000000003,0.40412000000000003,0.016150000000000025
+Held-out perturbations,GSE259352,7,deg512_bio_spearman,Without language,0.2405042857142857,0.18409571428571428,0.05640857142857144
+Held-out perturbations,GSE262686,2,deg512_bio_spearman,Without language,0.5936600000000001,0.544755,0.04890500000000003
+Held-out perturbations,GSE263256,7,deg512_bio_spearman,Without language,0.2294657142857143,0.30258428571428564,-0.07311857142857145
+Held-out perturbations,GSE272886,2,deg512_bio_spearman,Without language,0.34914999999999996,0.28064,0.06850999999999999
+Held-out perturbations,GSE274905,1,deg512_bio_spearman,Without language,0.04975,0.26188,-0.21212999999999999
+Held-out perturbations,GSE279945,1,deg512_bio_spearman,Without language,0.50356,0.49875,0.004809999999999981
+Held-out perturbations,GSE289201,2,deg512_bio_spearman,Without language,0.7872950000000001,0.77639,0.010904999999999998
+Held-out perturbations,GSE289395,14,deg512_bio_spearman,Without language,0.3286457142857143,0.38561357142857144,-0.05696785714285714
+Held-out perturbations,GSE302504,7,deg512_bio_spearman,Without language,0.36001714285714287,0.29375428571428575,0.06626285714285715
+Held-out perturbations,GSE305987,2,deg512_bio_spearman,Without language,0.309155,0.411845,-0.10269
+Held-out perturbations,GSE309443,6,deg512_bio_spearman,Without language,0.10271000000000001,0.052951666666666675,0.04975833333333334
+Held-out perturbations,GSE309799,2,deg512_bio_spearman,Without language,0.12255,0.1354,-0.012849999999999993
+Held-out perturbations,GSE310399,2,deg512_bio_spearman,Without language,0.405625,0.529995,-0.12436999999999998
+Held-out perturbations,GSE314342,2,deg512_bio_spearman,Without language,0.12475,0.06817999999999999,0.056569999999999995
+Held-out perturbations,GSE339293,2,deg512_bio_spearman,Without language,0.48796,0.5283450000000001,-0.040385000000000004
+Held-out perturbations,GSE349791,1,deg512_bio_spearman,Without language,0.31808,0.30223,0.015849999999999975
+Held-out perturbations,GSE351007,2,deg512_bio_spearman,Without language,0.41444000000000003,0.25009000000000003,0.16435
+Held-out perturbations,GSE354023,1,deg512_bio_spearman,Without language,0.31171,0.38651,-0.07480000000000003
+Held-out perturbations,SCP1064_FrangiehIzar2021,2,deg512_bio_spearman,Without language,0.34224,0.296085,0.04615500000000003
+Held-out perturbations,E-MTAB-13204,2,genome_lfc_bio_spearman,Coexpr-SVD,0.126585,0.073405,0.05318
+Held-out perturbations,GSE119450,2,genome_lfc_bio_spearman,Coexpr-SVD,0.164925,0.03863,0.126295
+Held-out perturbations,GSE143417,2,genome_lfc_bio_spearman,Coexpr-SVD,0.164385,0.17917,-0.014785
+Held-out perturbations,GSE153056,7,genome_lfc_bio_spearman,Coexpr-SVD,0.12982,0.004984285714285714,0.12483571428571429
+Held-out perturbations,GSE190604,2,genome_lfc_bio_spearman,Coexpr-SVD,0.25924,0.104885,0.154355
+Held-out perturbations,GSE192998,2,genome_lfc_bio_spearman,Coexpr-SVD,0.18090499999999998,0.38108,-0.200175
+Held-out perturbations,GSE193736,2,genome_lfc_bio_spearman,Coexpr-SVD,0.12020499999999999,0.04669,0.073515
+Held-out perturbations,GSE195814,2,genome_lfc_bio_spearman,Coexpr-SVD,0.132655,0.0306,0.102055
+Held-out perturbations,GSE218985,4,genome_lfc_bio_spearman,Coexpr-SVD,0.0428925,0.034695000000000004,0.008197500000000003
+Held-out perturbations,GSE232822,2,genome_lfc_bio_spearman,Coexpr-SVD,0.33818000000000004,0.17742999999999998,0.16075
+Held-out perturbations,GSE244180,2,genome_lfc_bio_spearman,Coexpr-SVD,0.19591999999999998,0.035965,0.159955
+Held-out perturbations,GSE249316,2,genome_lfc_bio_spearman,Coexpr-SVD,0.21747500000000003,0.052455,0.16502
+Held-out perturbations,GSE259352,7,genome_lfc_bio_spearman,Coexpr-SVD,0.11584142857142857,0.04637142857142857,0.06947
+Held-out perturbations,GSE262686,2,genome_lfc_bio_spearman,Coexpr-SVD,0.283385,0.17323,0.11015500000000002
+Held-out perturbations,GSE263256,7,genome_lfc_bio_spearman,Coexpr-SVD,0.06719714285714286,0.06559428571428572,0.001602857142857144
+Held-out perturbations,GSE272886,2,genome_lfc_bio_spearman,Coexpr-SVD,0.19340000000000002,0.01422,0.17918
+Held-out perturbations,GSE274905,1,genome_lfc_bio_spearman,Coexpr-SVD,0.04118,0.00524,0.03594
+Held-out perturbations,GSE279945,1,genome_lfc_bio_spearman,Coexpr-SVD,0.26265,0.16947,0.09317999999999999
+Held-out perturbations,GSE289201,2,genome_lfc_bio_spearman,Coexpr-SVD,0.36687000000000003,0.440355,-0.073485
+Held-out perturbations,GSE289395,14,genome_lfc_bio_spearman,Coexpr-SVD,0.17552214285714288,0.059285,0.11623714285714286
+Held-out perturbations,GSE302504,7,genome_lfc_bio_spearman,Coexpr-SVD,0.18235714285714288,0.03914,0.14321714285714288
+Held-out perturbations,GSE305987,2,genome_lfc_bio_spearman,Coexpr-SVD,0.155435,0.06317500000000001,0.09226
+Held-out perturbations,GSE309443,6,genome_lfc_bio_spearman,Coexpr-SVD,0.11097833333333333,-0.008513333333333333,0.11949166666666666
+Held-out perturbations,GSE309799,2,genome_lfc_bio_spearman,Coexpr-SVD,0.04961,-0.13384,0.18345
+Held-out perturbations,GSE310399,2,genome_lfc_bio_spearman,Coexpr-SVD,0.11849,0.08851,0.029979999999999993
+Held-out perturbations,GSE314342,2,genome_lfc_bio_spearman,Coexpr-SVD,0.09151000000000001,0.11789,-0.026379999999999997
+Held-out perturbations,GSE339293,2,genome_lfc_bio_spearman,Coexpr-SVD,0.26326,0.180265,0.082995
+Held-out perturbations,GSE349791,1,genome_lfc_bio_spearman,Coexpr-SVD,0.1903,0.13189,0.05840999999999999
+Held-out perturbations,GSE351007,2,genome_lfc_bio_spearman,Coexpr-SVD,0.24681999999999998,0.15741,0.08940999999999999
+Held-out perturbations,GSE354023,1,genome_lfc_bio_spearman,Coexpr-SVD,0.08413,0.06943,0.01469999999999999
+Held-out perturbations,SCP1064_FrangiehIzar2021,2,genome_lfc_bio_spearman,Coexpr-SVD,0.110035,0.147555,-0.037520000000000005
+Held-out perturbations,E-MTAB-13204,2,genome_lfc_bio_spearman,Without language,0.126585,0.08098,0.04560500000000001
+Held-out perturbations,GSE119450,2,genome_lfc_bio_spearman,Without language,0.164925,0.135405,0.02951999999999999
+Held-out perturbations,GSE143417,2,genome_lfc_bio_spearman,Without language,0.164385,0.15965,0.004735000000000003
+Held-out perturbations,GSE153056,7,genome_lfc_bio_spearman,Without language,0.12982,0.14381285714285716,-0.013992857142857142
+Held-out perturbations,GSE190604,2,genome_lfc_bio_spearman,Without language,0.25924,0.19027,0.06896999999999999
+Held-out perturbations,GSE192998,2,genome_lfc_bio_spearman,Without language,0.18090499999999998,0.25133500000000003,-0.07043000000000002
+Held-out perturbations,GSE193736,2,genome_lfc_bio_spearman,Without language,0.12020499999999999,0.090375,0.02983
+Held-out perturbations,GSE195814,2,genome_lfc_bio_spearman,Without language,0.132655,0.17007,-0.03741499999999999
+Held-out perturbations,GSE218985,4,genome_lfc_bio_spearman,Without language,0.0428925,0.0499625,-0.00707
+Held-out perturbations,GSE232822,2,genome_lfc_bio_spearman,Without language,0.33818000000000004,0.26529,0.07289
+Held-out perturbations,GSE244180,2,genome_lfc_bio_spearman,Without language,0.19591999999999998,0.162525,0.033394999999999994
+Held-out perturbations,GSE249316,2,genome_lfc_bio_spearman,Without language,0.21747500000000003,0.19827499999999998,0.019200000000000023
+Held-out perturbations,GSE259352,7,genome_lfc_bio_spearman,Without language,0.11584142857142857,0.11397,0.0018714285714285725
+Held-out perturbations,GSE262686,2,genome_lfc_bio_spearman,Without language,0.283385,0.24736000000000002,0.036025
+Held-out perturbations,GSE263256,7,genome_lfc_bio_spearman,Without language,0.06719714285714286,0.08878428571428572,-0.021587142857142853
+Held-out perturbations,GSE272886,2,genome_lfc_bio_spearman,Without language,0.19340000000000002,0.178655,0.014745000000000008
+Held-out perturbations,GSE274905,1,genome_lfc_bio_spearman,Without language,0.04118,0.13469,-0.09351000000000001
+Held-out perturbations,GSE279945,1,genome_lfc_bio_spearman,Without language,0.26265,0.28107,-0.018419999999999992
+Held-out perturbations,GSE289201,2,genome_lfc_bio_spearman,Without language,0.36687000000000003,0.312975,0.053895
+Held-out perturbations,GSE289395,14,genome_lfc_bio_spearman,Without language,0.17552214285714288,0.1818307142857143,-0.0063085714285714325
+Held-out perturbations,GSE302504,7,genome_lfc_bio_spearman,Without language,0.18235714285714288,0.13968714285714284,0.04267
+Held-out perturbations,GSE305987,2,genome_lfc_bio_spearman,Without language,0.155435,0.22193000000000002,-0.06649500000000001
+Held-out perturbations,GSE309443,6,genome_lfc_bio_spearman,Without language,0.11097833333333333,0.10611833333333333,0.00486
+Held-out perturbations,GSE309799,2,genome_lfc_bio_spearman,Without language,0.04961,0.07302,-0.023410000000000004
+Held-out perturbations,GSE310399,2,genome_lfc_bio_spearman,Without language,0.11849,0.14784999999999998,-0.029359999999999997
+Held-out perturbations,GSE314342,2,genome_lfc_bio_spearman,Without language,0.09151000000000001,0.10313,-0.011619999999999998
+Held-out perturbations,GSE339293,2,genome_lfc_bio_spearman,Without language,0.26326,0.26210500000000003,0.0011549999999999894
+Held-out perturbations,GSE349791,1,genome_lfc_bio_spearman,Without language,0.1903,0.21261,-0.022309999999999997
+Held-out perturbations,GSE351007,2,genome_lfc_bio_spearman,Without language,0.24681999999999998,0.20065,0.04617
+Held-out perturbations,GSE354023,1,genome_lfc_bio_spearman,Without language,0.08413,0.02002,0.06411
+Held-out perturbations,SCP1064_FrangiehIzar2021,2,genome_lfc_bio_spearman,Without language,0.110035,0.08638,0.023655
+Held-out perturbations,E-MTAB-13204,2,top20_bio_dir,Coexpr-SVD,0.725,0.775,-0.050000000000000044
+Held-out perturbations,GSE119450,2,top20_bio_dir,Coexpr-SVD,0.725,0.7250000000000001,-5.551115123125783e-17
+Held-out perturbations,GSE143417,2,top20_bio_dir,Coexpr-SVD,0.825,0.85,-0.024999999999999967
+Held-out perturbations,GSE153056,7,top20_bio_dir,Coexpr-SVD,0.5000000000000001,0.4214285714285714,0.0785714285714286
+Held-out perturbations,GSE190604,2,top20_bio_dir,Coexpr-SVD,0.7,0.675,0.025000000000000022
+Held-out perturbations,GSE192998,2,top20_bio_dir,Coexpr-SVD,0.7,0.7749999999999999,-0.07499999999999996
+Held-out perturbations,GSE193736,2,top20_bio_dir,Coexpr-SVD,0.7250000000000001,0.575,0.15000000000000002
+Held-out perturbations,GSE195814,2,top20_bio_dir,Coexpr-SVD,0.525,0.5,0.025000000000000022
+Held-out perturbations,GSE218985,4,top20_bio_dir,Coexpr-SVD,0.6000000000000001,0.6375,-0.03749999999999999
+Held-out perturbations,GSE232822,2,top20_bio_dir,Coexpr-SVD,0.75,0.65,0.09999999999999998
+Held-out perturbations,GSE244180,2,top20_bio_dir,Coexpr-SVD,0.42500000000000004,0.5249999999999999,-0.09999999999999995
+Held-out perturbations,GSE249316,2,top20_bio_dir,Coexpr-SVD,0.575,0.575,0.0
+Held-out perturbations,GSE259352,7,top20_bio_dir,Coexpr-SVD,0.5928571428571429,0.5285714285714286,0.06428571428571427
+Held-out perturbations,GSE262686,2,top20_bio_dir,Coexpr-SVD,0.825,0.775,0.04999999999999993
+Held-out perturbations,GSE263256,7,top20_bio_dir,Coexpr-SVD,0.6857142857142857,0.6714285714285715,0.0142857142857143
+Held-out perturbations,GSE272886,2,top20_bio_dir,Coexpr-SVD,0.35,0.47500000000000003,-0.12500000000000003
+Held-out perturbations,GSE274905,1,top20_bio_dir,Coexpr-SVD,0.4,0.45,-0.04999999999999999
+Held-out perturbations,GSE279945,1,top20_bio_dir,Coexpr-SVD,0.95,0.95,0.0
+Held-out perturbations,GSE289201,2,top20_bio_dir,Coexpr-SVD,0.9,0.8999999999999999,5.551115123125783e-17
+Held-out perturbations,GSE289395,14,top20_bio_dir,Coexpr-SVD,0.5571428571428572,0.5428571428571428,0.014285714285714287
+Held-out perturbations,GSE302504,7,top20_bio_dir,Coexpr-SVD,0.6571428571428573,0.6642857142857144,-0.007142857142857141
+Held-out perturbations,GSE305987,2,top20_bio_dir,Coexpr-SVD,0.625,0.65,-0.025000000000000022
+Held-out perturbations,GSE309443,6,top20_bio_dir,Coexpr-SVD,0.525,0.46666666666666673,0.058333333333333355
+Held-out perturbations,GSE309799,2,top20_bio_dir,Coexpr-SVD,0.45,0.525,-0.07500000000000001
+Held-out perturbations,GSE310399,2,top20_bio_dir,Coexpr-SVD,0.875,0.8999999999999999,-0.024999999999999967
+Held-out perturbations,GSE314342,2,top20_bio_dir,Coexpr-SVD,0.675,0.625,0.04999999999999999
+Held-out perturbations,GSE339293,2,top20_bio_dir,Coexpr-SVD,0.55,0.7250000000000001,-0.175
+Held-out perturbations,GSE349791,1,top20_bio_dir,Coexpr-SVD,0.7,0.6,0.09999999999999998
+Held-out perturbations,GSE351007,2,top20_bio_dir,Coexpr-SVD,0.725,0.7749999999999999,-0.04999999999999999
+Held-out perturbations,GSE354023,1,top20_bio_dir,Coexpr-SVD,0.65,0.6,0.050000000000000044
+Held-out perturbations,SCP1064_FrangiehIzar2021,2,top20_bio_dir,Coexpr-SVD,0.625,0.775,-0.15000000000000002
+Held-out perturbations,E-MTAB-13204,2,top20_bio_dir,Without language,0.725,0.6499999999999999,0.07500000000000001
+Held-out perturbations,GSE119450,2,top20_bio_dir,Without language,0.725,0.6499999999999999,0.07500000000000001
+Held-out perturbations,GSE143417,2,top20_bio_dir,Without language,0.825,0.75,0.07500000000000001
+Held-out perturbations,GSE153056,7,top20_bio_dir,Without language,0.5000000000000001,0.48571428571428577,0.01428571428571431
+Held-out perturbations,GSE190604,2,top20_bio_dir,Without language,0.7,0.625,0.07499999999999998
+Held-out perturbations,GSE192998,2,top20_bio_dir,Without language,0.7,0.75,-0.04999999999999999
+Held-out perturbations,GSE193736,2,top20_bio_dir,Without language,0.7250000000000001,0.675,0.050000000000000044
+Held-out perturbations,GSE195814,2,top20_bio_dir,Without language,0.525,0.5249999999999999,5.551115123125783e-17
+Held-out perturbations,GSE218985,4,top20_bio_dir,Without language,0.6000000000000001,0.675,-0.075
+Held-out perturbations,GSE232822,2,top20_bio_dir,Without language,0.75,0.725,0.025000000000000022
+Held-out perturbations,GSE244180,2,top20_bio_dir,Without language,0.42500000000000004,0.425,2.7755575615628914e-17
+Held-out perturbations,GSE249316,2,top20_bio_dir,Without language,0.575,0.6000000000000001,-0.025000000000000022
+Held-out perturbations,GSE259352,7,top20_bio_dir,Without language,0.5928571428571429,0.5571428571428572,0.03571428571428573
+Held-out perturbations,GSE262686,2,top20_bio_dir,Without language,0.825,0.6,0.22499999999999998
+Held-out perturbations,GSE263256,7,top20_bio_dir,Without language,0.6857142857142857,0.7714285714285715,-0.0857142857142857
+Held-out perturbations,GSE272886,2,top20_bio_dir,Without language,0.35,0.25,0.1
+Held-out perturbations,GSE274905,1,top20_bio_dir,Without language,0.4,0.55,-0.15000000000000002
+Held-out perturbations,GSE279945,1,top20_bio_dir,Without language,0.95,1.0,-0.050000000000000044
+Held-out perturbations,GSE289201,2,top20_bio_dir,Without language,0.9,0.85,0.050000000000000044
+Held-out perturbations,GSE289395,14,top20_bio_dir,Without language,0.5571428571428572,0.5892857142857143,-0.03214285714285715
+Held-out perturbations,GSE302504,7,top20_bio_dir,Without language,0.6571428571428573,0.6428571428571429,0.01428571428571429
+Held-out perturbations,GSE305987,2,top20_bio_dir,Without language,0.625,0.775,-0.15000000000000002
+Held-out perturbations,GSE309443,6,top20_bio_dir,Without language,0.525,0.4666666666666666,0.05833333333333332
+Held-out perturbations,GSE309799,2,top20_bio_dir,Without language,0.45,0.225,0.225
+Held-out perturbations,GSE310399,2,top20_bio_dir,Without language,0.875,0.95,-0.07500000000000001
+Held-out perturbations,GSE314342,2,top20_bio_dir,Without language,0.675,0.625,0.04999999999999996
+Held-out perturbations,GSE339293,2,top20_bio_dir,Without language,0.55,0.6499999999999999,-0.09999999999999995
+Held-out perturbations,GSE349791,1,top20_bio_dir,Without language,0.7,0.65,0.04999999999999993
+Held-out perturbations,GSE351007,2,top20_bio_dir,Without language,0.725,0.6000000000000001,0.12499999999999994
+Held-out perturbations,GSE354023,1,top20_bio_dir,Without language,0.65,0.85,-0.19999999999999996
+Held-out perturbations,SCP1064_FrangiehIzar2021,2,top20_bio_dir,Without language,0.625,0.65,-0.025000000000000022
+Held-out patients,GSE207192,11,deg512_bio_spearman,Coexpr-SVD,0.7262572727272727,0.6086454545454546,0.11761181818181815
+Held-out patients,GSE217245,11,deg512_bio_spearman,Coexpr-SVD,0.4017318181818182,0.3402872727272727,0.06144454545454547
+Held-out patients,GSE224550,11,deg512_bio_spearman,Coexpr-SVD,0.6457990909090908,0.4790227272727273,0.16677636363636364
+Held-out patients,GSE230033,1,deg512_bio_spearman,Coexpr-SVD,0.51757,0.43911,0.07845999999999997
+Held-out patients,GSE262072,11,deg512_bio_spearman,Coexpr-SVD,0.9006772727272726,0.8928190909090908,0.007858181818181815
+Held-out patients,GSE263931,11,deg512_bio_spearman,Coexpr-SVD,0.46397090909090916,0.4596772727272727,0.004293636363636358
+Held-out patients,GSE266486,10,deg512_bio_spearman,Coexpr-SVD,0.8145870000000001,0.796305,0.01828200000000002
+Held-out patients,GSE271915,10,deg512_bio_spearman,Coexpr-SVD,0.450147,0.30897,0.141177
+Held-out patients,GSE296419,10,deg512_bio_spearman,Coexpr-SVD,0.486264,0.534073,-0.04780899999999998
+Held-out patients,Zenodo14732727,10,deg512_bio_spearman,Coexpr-SVD,0.45820799999999995,0.44701,0.011198
+Held-out patients,GSE207192,11,deg512_bio_spearman,Without language,0.7262572727272727,0.7248781818181819,0.0013790909090909105
+Held-out patients,GSE217245,11,deg512_bio_spearman,Without language,0.4017318181818182,0.36872363636363636,0.03300818181818181
+Held-out patients,GSE224550,11,deg512_bio_spearman,Without language,0.6457990909090908,0.6176336363636362,0.028165454545454553
+Held-out patients,GSE230033,1,deg512_bio_spearman,Without language,0.51757,0.44578,0.07178999999999996
+Held-out patients,GSE262072,11,deg512_bio_spearman,Without language,0.9006772727272726,0.8901809090909091,0.010496363636363637
+Held-out patients,GSE263931,11,deg512_bio_spearman,Without language,0.46397090909090916,0.4875190909090909,-0.023548181818181812
+Held-out patients,GSE266486,10,deg512_bio_spearman,Without language,0.8145870000000001,0.79264,0.021947000000000015
+Held-out patients,GSE271915,10,deg512_bio_spearman,Without language,0.450147,0.48647,-0.036323000000000015
+Held-out patients,GSE296419,10,deg512_bio_spearman,Without language,0.486264,0.48367799999999994,0.0025860000000000024
+Held-out patients,Zenodo14732727,10,deg512_bio_spearman,Without language,0.45820799999999995,0.487051,-0.028843000000000008
+Held-out patients,GSE207192,11,genome_lfc_bio_spearman,Coexpr-SVD,0.40223090909090914,0.4052772727272727,-0.0030463636363636374
+Held-out patients,GSE217245,11,genome_lfc_bio_spearman,Coexpr-SVD,0.15750636363636364,0.13712000000000002,0.020386363636363636
+Held-out patients,GSE224550,11,genome_lfc_bio_spearman,Coexpr-SVD,0.3077981818181818,0.16921272727272726,0.13858545454545454
+Held-out patients,GSE230033,1,genome_lfc_bio_spearman,Coexpr-SVD,0.25825,0.15782,0.10042999999999999
+Held-out patients,GSE262072,11,genome_lfc_bio_spearman,Coexpr-SVD,0.5995718181818183,0.5854654545454546,0.014106363636363644
+Held-out patients,GSE263931,11,genome_lfc_bio_spearman,Coexpr-SVD,0.23307818181818182,0.14986818181818184,0.08320999999999999
+Held-out patients,GSE266486,10,genome_lfc_bio_spearman,Coexpr-SVD,0.430393,0.411756,0.018637000000000004
+Held-out patients,GSE271915,10,genome_lfc_bio_spearman,Coexpr-SVD,0.24868600000000002,0.16762099999999996,0.08106500000000001
+Held-out patients,GSE296419,10,genome_lfc_bio_spearman,Coexpr-SVD,0.24115899999999998,0.30395099999999997,-0.062792
+Held-out patients,Zenodo14732727,10,genome_lfc_bio_spearman,Coexpr-SVD,0.220856,0.236338,-0.015482000000000006
+Held-out patients,GSE207192,11,genome_lfc_bio_spearman,Without language,0.40223090909090914,0.3826154545454546,0.019615454545454547
+Held-out patients,GSE217245,11,genome_lfc_bio_spearman,Without language,0.15750636363636364,0.13552545454545453,0.021980909090909093
+Held-out patients,GSE224550,11,genome_lfc_bio_spearman,Without language,0.3077981818181818,0.26336454545454546,0.04443363636363636
+Held-out patients,GSE230033,1,genome_lfc_bio_spearman,Without language,0.25825,0.25048,0.007769999999999999
+Held-out patients,GSE262072,11,genome_lfc_bio_spearman,Without language,0.5995718181818183,0.5091836363636364,0.09038818181818181
+Held-out patients,GSE263931,11,genome_lfc_bio_spearman,Without language,0.23307818181818182,0.2271672727272727,0.005910909090909091
+Held-out patients,GSE266486,10,genome_lfc_bio_spearman,Without language,0.430393,0.38910799999999995,0.04128500000000001
+Held-out patients,GSE271915,10,genome_lfc_bio_spearman,Without language,0.24868600000000002,0.238539,0.010147000000000003
+Held-out patients,GSE296419,10,genome_lfc_bio_spearman,Without language,0.24115899999999998,0.21852100000000002,0.022638000000000002
+Held-out patients,Zenodo14732727,10,genome_lfc_bio_spearman,Without language,0.220856,0.19604700000000003,0.024808999999999998
+Held-out patients,GSE207192,11,top20_bio_dir,Coexpr-SVD,0.8545454545454544,0.8181818181818182,0.03636363636363635
+Held-out patients,GSE217245,11,top20_bio_dir,Coexpr-SVD,0.6409090909090909,0.6590909090909091,-0.01818181818181821
+Held-out patients,GSE224550,11,top20_bio_dir,Coexpr-SVD,0.9454545454545454,0.8727272727272729,0.0727272727272727
+Held-out patients,GSE230033,1,top20_bio_dir,Coexpr-SVD,0.4,0.5,-0.09999999999999998
+Held-out patients,GSE262072,11,top20_bio_dir,Coexpr-SVD,0.9863636363636363,0.9818181818181819,0.004545454545454539
+Held-out patients,GSE263931,11,top20_bio_dir,Coexpr-SVD,0.7363636363636363,0.7454545454545456,-0.009090909090909084
+Held-out patients,GSE266486,10,top20_bio_dir,Coexpr-SVD,0.9149999999999998,0.97,-0.05499999999999999
+Held-out patients,GSE271915,10,top20_bio_dir,Coexpr-SVD,0.71,0.6950000000000001,0.014999999999999986
+Held-out patients,GSE296419,10,top20_bio_dir,Coexpr-SVD,0.645,0.835,-0.19
+Held-out patients,Zenodo14732727,10,top20_bio_dir,Coexpr-SVD,0.76,0.8150000000000001,-0.05499999999999998
+Held-out patients,GSE207192,11,top20_bio_dir,Without language,0.8545454545454544,0.8818181818181817,-0.02727272727272728
+Held-out patients,GSE217245,11,top20_bio_dir,Without language,0.6409090909090909,0.6272727272727274,0.013636363636363613
+Held-out patients,GSE224550,11,top20_bio_dir,Without language,0.9454545454545454,0.9409090909090907,0.00454545454545455
+Held-out patients,GSE230033,1,top20_bio_dir,Without language,0.4,0.25,0.15000000000000002
+Held-out patients,GSE262072,11,top20_bio_dir,Without language,0.9863636363636363,0.9863636363636363,0.0
+Held-out patients,GSE263931,11,top20_bio_dir,Without language,0.7363636363636363,0.7863636363636363,-0.049999999999999996
+Held-out patients,GSE266486,10,top20_bio_dir,Without language,0.9149999999999998,0.93,-0.014999999999999996
+Held-out patients,GSE271915,10,top20_bio_dir,Without language,0.71,0.745,-0.03500000000000001
+Held-out patients,GSE296419,10,top20_bio_dir,Without language,0.645,0.7,-0.05500000000000001
+Held-out patients,Zenodo14732727,10,top20_bio_dir,Without language,0.76,0.805,-0.044999999999999984
+External cohorts,GSE197268,8,deg512_bio_spearman,Coexpr-SVD,0.58006,0.6344712499999999,-0.05441124999999998
+External cohorts,GSE210079,8,deg512_bio_spearman,Coexpr-SVD,0.26021,0.16366375,0.09654625
+External cohorts,GSE223071,10,deg512_bio_spearman,Coexpr-SVD,0.5691219999999999,0.546664,0.022457999999999985
+External cohorts,GSE235760,8,deg512_bio_spearman,Coexpr-SVD,0.70967125,0.58833,0.12134125000000001
+External cohorts,GSE246490,10,deg512_bio_spearman,Coexpr-SVD,0.71032,0.7192740000000001,-0.008954000000000028
+External cohorts,GSE253352,8,deg512_bio_spearman,Coexpr-SVD,0.75243375,0.7718625,-0.01942874999999998
+External cohorts,GSE261235,10,deg512_bio_spearman,Coexpr-SVD,0.496197,0.49120500000000006,0.004991999999999985
+External cohorts,GSE290722,8,deg512_bio_spearman,Coexpr-SVD,0.38787499999999997,0.2473,0.140575
+External cohorts,GSE294601,9,deg512_bio_spearman,Coexpr-SVD,0.40710555555555555,0.5194933333333334,-0.11238777777777778
+External cohorts,GSE304878,8,deg512_bio_spearman,Coexpr-SVD,0.5708850000000001,0.58297875,-0.012093750000000014
+External cohorts,GSE324824,9,deg512_bio_spearman,Coexpr-SVD,0.3924522222222222,0.23772111111111116,0.15473111111111107
+External cohorts,GSE197268,8,deg512_bio_spearman,Without language,0.58006,0.6734575,-0.0933975
+External cohorts,GSE210079,8,deg512_bio_spearman,Without language,0.26021,0.17783374999999998,0.08237625000000001
+External cohorts,GSE223071,10,deg512_bio_spearman,Without language,0.5691219999999999,0.376399,0.19272299999999998
+External cohorts,GSE235760,8,deg512_bio_spearman,Without language,0.70967125,0.7028449999999999,0.00682625000000002
+External cohorts,GSE246490,10,deg512_bio_spearman,Without language,0.71032,0.6977,0.012619999999999987
+External cohorts,GSE253352,8,deg512_bio_spearman,Without language,0.75243375,0.7498925000000001,0.0025412500000000504
+External cohorts,GSE261235,10,deg512_bio_spearman,Without language,0.496197,0.520303,-0.024106000000000037
+External cohorts,GSE290722,8,deg512_bio_spearman,Without language,0.38787499999999997,0.355735,0.032139999999999995
+External cohorts,GSE294601,9,deg512_bio_spearman,Without language,0.40710555555555555,0.52784,-0.12073444444444448
+External cohorts,GSE304878,8,deg512_bio_spearman,Without language,0.5708850000000001,0.56599,0.004894999999999983
+External cohorts,GSE324824,9,deg512_bio_spearman,Without language,0.3924522222222222,0.38234777777777773,0.01010444444444444
+External cohorts,GSE197268,8,genome_lfc_bio_spearman,Coexpr-SVD,0.30291625,0.2643975,0.038518750000000004
+External cohorts,GSE210079,8,genome_lfc_bio_spearman,Coexpr-SVD,0.23068,0.011560000000000008,0.21912
+External cohorts,GSE223071,10,genome_lfc_bio_spearman,Coexpr-SVD,0.24539,0.22605399999999998,0.019336
+External cohorts,GSE235760,8,genome_lfc_bio_spearman,Coexpr-SVD,0.3805725,0.2001475,0.180425
+External cohorts,GSE246490,10,genome_lfc_bio_spearman,Coexpr-SVD,0.337484,0.347019,-0.009534999999999998
+External cohorts,GSE253352,8,genome_lfc_bio_spearman,Coexpr-SVD,0.3986075,0.44593125,-0.047323750000000005
+External cohorts,GSE261235,10,genome_lfc_bio_spearman,Coexpr-SVD,0.3146030000000001,0.249936,0.06466699999999999
+External cohorts,GSE290722,8,genome_lfc_bio_spearman,Coexpr-SVD,0.20337125,0.09708874999999999,0.1062825
+External cohorts,GSE294601,9,genome_lfc_bio_spearman,Coexpr-SVD,0.27762555555555557,0.2541377777777778,0.023487777777777774
+External cohorts,GSE304878,8,genome_lfc_bio_spearman,Coexpr-SVD,0.28998625,0.25608000000000003,0.033906250000000006
+External cohorts,GSE324824,9,genome_lfc_bio_spearman,Coexpr-SVD,0.18551777777777778,0.09739111111111111,0.08812666666666664
+External cohorts,GSE197268,8,genome_lfc_bio_spearman,Without language,0.30291625,0.32286375,-0.019947499999999986
+External cohorts,GSE210079,8,genome_lfc_bio_spearman,Without language,0.23068,0.16928749999999998,0.061392500000000017
+External cohorts,GSE223071,10,genome_lfc_bio_spearman,Without language,0.24539,0.22548200000000002,0.01990799999999999
+External cohorts,GSE235760,8,genome_lfc_bio_spearman,Without language,0.3805725,0.36427,0.016302500000000008
+External cohorts,GSE246490,10,genome_lfc_bio_spearman,Without language,0.337484,0.29896700000000004,0.038517
+External cohorts,GSE253352,8,genome_lfc_bio_spearman,Without language,0.3986075,0.316205,0.08240249999999999
+External cohorts,GSE261235,10,genome_lfc_bio_spearman,Without language,0.3146030000000001,0.320462,-0.005858999999999998
+External cohorts,GSE290722,8,genome_lfc_bio_spearman,Without language,0.20337125,0.17370625,0.029665000000000004
+External cohorts,GSE294601,9,genome_lfc_bio_spearman,Without language,0.27762555555555557,0.25397,0.023655555555555565
+External cohorts,GSE304878,8,genome_lfc_bio_spearman,Without language,0.28998625,0.263185,0.02680125000000001
+External cohorts,GSE324824,9,genome_lfc_bio_spearman,Without language,0.18551777777777778,0.17756666666666665,0.00795111111111111
+External cohorts,GSE197268,8,top20_bio_dir,Coexpr-SVD,0.83125,0.8875,-0.056249999999999994
+External cohorts,GSE210079,8,top20_bio_dir,Coexpr-SVD,0.5874999999999999,0.6187499999999999,-0.03125000000000002
+External cohorts,GSE223071,10,top20_bio_dir,Coexpr-SVD,0.71,0.89,-0.18000000000000002
+External cohorts,GSE235760,8,top20_bio_dir,Coexpr-SVD,0.8875,0.9,-0.01249999999999999
+External cohorts,GSE246490,10,top20_bio_dir,Coexpr-SVD,0.8949999999999999,0.89,0.0050000000000000044
+External cohorts,GSE253352,8,top20_bio_dir,Coexpr-SVD,0.76875,0.85625,-0.0875
+External cohorts,GSE261235,10,top20_bio_dir,Coexpr-SVD,0.655,0.755,-0.09999999999999999
+External cohorts,GSE290722,8,top20_bio_dir,Coexpr-SVD,0.63125,0.6375,-0.006249999999999985
+External cohorts,GSE294601,9,top20_bio_dir,Coexpr-SVD,0.6833333333333332,0.7888888888888889,-0.10555555555555556
+External cohorts,GSE304878,8,top20_bio_dir,Coexpr-SVD,0.7375,0.84375,-0.10625000000000001
+External cohorts,GSE324824,9,top20_bio_dir,Coexpr-SVD,0.6222222222222222,0.6888888888888889,-0.06666666666666667
+External cohorts,GSE197268,8,top20_bio_dir,Without language,0.83125,0.89375,-0.06250000000000001
+External cohorts,GSE210079,8,top20_bio_dir,Without language,0.5874999999999999,0.5625,0.02499999999999998
+External cohorts,GSE223071,10,top20_bio_dir,Without language,0.71,0.8300000000000001,-0.12000000000000002
+External cohorts,GSE235760,8,top20_bio_dir,Without language,0.8875,0.9125,-0.025
+External cohorts,GSE246490,10,top20_bio_dir,Without language,0.8949999999999999,0.8950000000000001,0.0
+External cohorts,GSE253352,8,top20_bio_dir,Without language,0.76875,0.8624999999999999,-0.09375
+External cohorts,GSE261235,10,top20_bio_dir,Without language,0.655,0.7000000000000001,-0.045
+External cohorts,GSE290722,8,top20_bio_dir,Without language,0.63125,0.63125,-6.938893903907228e-18
+External cohorts,GSE294601,9,top20_bio_dir,Without language,0.6833333333333332,0.7666666666666667,-0.08333333333333331
+External cohorts,GSE304878,8,top20_bio_dir,Without language,0.7375,0.8125,-0.07499999999999998
+External cohorts,GSE324824,9,top20_bio_dir,Without language,0.6222222222222222,0.661111111111111,-0.03888888888888888

@@ -1,0 +1,46 @@
+set,metric,model,n_transitions,n_cohorts,minimum,q25,median,q75,maximum,mean,negative_count,zero_count,negative_cohorts
+All transitions,Top-512 residual correlation,CAR-CellGemma,288,52,-0.26212000,0.30241000,0.48630000,0.68813500,0.95033000,0.48265212,10,0,9
+All transitions,Top-512 residual correlation,Without language,288,52,-0.31427000,0.29434750,0.48066500,0.66023750,0.94899000,0.47526358,7,0,5
+All transitions,Top-512 residual correlation,Coexpr-SVD,288,52,-0.36810000,0.17227250,0.42133000,0.65232000,0.95669000,0.40948014,26,0,13
+All transitions,Transcriptome-wide correlation,CAR-CellGemma,288,52,-0.06655000,0.14918250,0.23638000,0.34795750,0.69700000,0.25299118,8,0,5
+All transitions,Transcriptome-wide correlation,Without language,288,52,-0.07919000,0.14080250,0.22291500,0.31054500,0.58994000,0.23294774,3,0,3
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,288,52,-0.17259000,0.06669750,0.15282000,0.30839750,0.87337000,0.19441271,29,0,17
+All transitions,Top-20 sign agreement,CAR-CellGemma,288,52,0.10000000,0.55000000,0.72500000,0.90000000,1.00000000,0.71545139,,0,
+All transitions,Top-20 sign agreement,Without language,288,52,0.05000000,0.60000000,0.75000000,0.95000000,1.00000000,0.73645833,,0,
+All transitions,Top-20 sign agreement,Coexpr-SVD,288,52,0.15000000,0.60000000,0.80000000,0.90000000,1.00000000,0.74357639,,0,
+Held-out perturbations,Top-512 residual correlation,CAR-CellGemma,96,31,-0.26212000,0.17371750,0.32973500,0.45584500,0.81294000,0.32114469,7,0,6
+Held-out perturbations,Top-512 residual correlation,Without language,96,31,-0.31427000,0.19572500,0.30203500,0.44885250,0.78581000,0.31262198,6,0,4
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,96,31,-0.36810000,0.05596250,0.16596500,0.31356000,0.79199000,0.18486885,17,0,8
+Held-out perturbations,Transcriptome-wide correlation,CAR-CellGemma,96,31,-0.06655000,0.08044000,0.16012000,0.21217250,0.38071000,0.15518854,3,0,2
+Held-out perturbations,Transcriptome-wide correlation,Without language,96,31,-0.07919000,0.09231500,0.14861500,0.21304000,0.38138000,0.15115437,1,0,1
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,96,31,-0.17259000,0.01854500,0.05672500,0.10530750,0.44379000,0.07421365,16,0,10
+Held-out perturbations,Top-20 sign agreement,CAR-CellGemma,96,31,0.20000000,0.50000000,0.65000000,0.75000000,1.00000000,0.62135417,,0,
+Held-out perturbations,Top-20 sign agreement,Without language,96,31,0.05000000,0.50000000,0.65000000,0.75000000,1.00000000,0.61562500,,0,
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,96,31,0.15000000,0.50000000,0.62500000,0.75000000,0.95000000,0.61510417,,0,
+Globally unseen subset,Top-512 residual correlation,CAR-CellGemma,54,24,-0.18629000,0.24795000,0.35440000,0.49183750,0.77767000,0.35193907,2,0,2
+Globally unseen subset,Top-512 residual correlation,Without language,54,24,-0.20226000,0.25009500,0.34437500,0.47728250,0.76831000,0.34063907,3,0,2
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,54,24,-0.36810000,0.09050750,0.23996500,0.36715250,0.78610000,0.22792148,8,0,4
+Globally unseen subset,Transcriptome-wide correlation,CAR-CellGemma,54,24,0.01516000,0.07542250,0.16412500,0.24058250,0.38071000,0.16380296,0,0,0
+Globally unseen subset,Transcriptome-wide correlation,Without language,54,24,0.02002000,0.09744250,0.16310500,0.22204000,0.38138000,0.16310389,0,0,0
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,54,24,-0.17259000,0.02406750,0.08385500,0.12940250,0.44379000,0.09261000,8,0,5
+Globally unseen subset,Top-20 sign agreement,CAR-CellGemma,54,24,0.20000000,0.50000000,0.65000000,0.78750000,0.95000000,0.63333333,,0,
+Globally unseen subset,Top-20 sign agreement,Without language,54,24,0.05000000,0.51250000,0.62500000,0.73750000,1.00000000,0.62500000,,0,
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,54,24,0.15000000,0.51250000,0.65000000,0.75000000,0.95000000,0.63055556,,0,
+Held-out patients,Top-512 residual correlation,CAR-CellGemma,96,10,-0.08965000,0.43307500,0.60194500,0.83279250,0.95033000,0.59512948,2,0,2
+Held-out patients,Top-512 residual correlation,Without language,96,10,0.05005000,0.45043000,0.59261500,0.82754250,0.94899000,0.59294229,0,0,0
+Held-out patients,Top-512 residual correlation,Coexpr-SVD,96,10,-0.31573000,0.34610500,0.48895500,0.83380500,0.95669000,0.54049646,2,0,2
+Held-out patients,Transcriptome-wide correlation,CAR-CellGemma,96,10,-0.06615000,0.20691000,0.29246000,0.46988500,0.69700000,0.31636698,3,0,2
+Held-out patients,Transcriptome-wide correlation,Without language,96,10,-0.05722000,0.17032000,0.27119500,0.39213000,0.58994000,0.28509427,2,0,2
+Held-out patients,Transcriptome-wide correlation,Coexpr-SVD,96,10,-0.11894000,0.12854500,0.20359500,0.45150250,0.87337000,0.28407146,4,0,4
+Held-out patients,Top-20 sign agreement,CAR-CellGemma,96,10,0.10000000,0.65000000,0.90000000,1.00000000,1.00000000,0.79687500,,0,
+Held-out patients,Top-20 sign agreement,Without language,96,10,0.25000000,0.68750000,0.90000000,1.00000000,1.00000000,0.81770833,,0,
+Held-out patients,Top-20 sign agreement,Coexpr-SVD,96,10,0.30000000,0.75000000,0.85000000,0.95000000,1.00000000,0.81770833,,0,
+External cohorts,Top-512 residual correlation,CAR-CellGemma,96,11,-0.10414000,0.41572500,0.56285000,0.70049250,0.88087000,0.53168219,1,0,1
+External cohorts,Top-512 residual correlation,Without language,96,11,-0.04000000,0.38186000,0.55235500,0.71144500,0.85939000,0.52022646,1,0,1
+External cohorts,Top-512 residual correlation,Coexpr-SVD,96,11,-0.22357000,0.36906500,0.59203000,0.71369000,0.86233000,0.50307510,7,0,3
+External cohorts,Transcriptome-wide correlation,CAR-CellGemma,96,11,-0.03529000,0.19731250,0.28259500,0.39176000,0.57674000,0.28741802,2,0,1
+External cohorts,Transcriptome-wide correlation,Without language,96,11,0.00895000,0.18871500,0.26110500,0.33729000,0.54816000,0.26259458,0,0,0
+External cohorts,Transcriptome-wide correlation,Coexpr-SVD,96,11,-0.15447000,0.13508000,0.22273500,0.35059000,0.57825000,0.22495302,9,0,3
+External cohorts,Top-20 sign agreement,CAR-CellGemma,96,11,0.35000000,0.55000000,0.75000000,0.90000000,1.00000000,0.72812500,,0,
+External cohorts,Top-20 sign agreement,Without language,96,11,0.30000000,0.65000000,0.85000000,0.95000000,1.00000000,0.77604167,,0,
+External cohorts,Top-20 sign agreement,Coexpr-SVD,96,11,0.20000000,0.70000000,0.85000000,0.95000000,1.00000000,0.79791667,,0,

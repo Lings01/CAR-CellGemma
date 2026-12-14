@@ -1,0 +1,769 @@
+set,metric,comparator,omitted_cohort,n_omitted,n_retained,retained_cohorts,omitted_mean_difference,retained_mean_difference
+All transitions,Top-512 residual correlation,Without language,E-MTAB-13204,2,286,51,0.10700000,0.01022778
+All transitions,Top-512 residual correlation,Without language,GSE119450,2,286,51,0.05494000,0.01124856
+All transitions,Top-512 residual correlation,Without language,GSE143417,2,286,51,0.03900000,0.01156111
+All transitions,Top-512 residual correlation,Without language,GSE153056,7,281,51,-0.02682286,0.01285175
+All transitions,Top-512 residual correlation,Without language,GSE190604,2,286,51,0.14175000,0.00954640
+All transitions,Top-512 residual correlation,Without language,GSE192998,2,286,51,-0.03766500,0.01306435
+All transitions,Top-512 residual correlation,Without language,GSE193736,2,286,51,0.14474000,0.00948778
+All transitions,Top-512 residual correlation,Without language,GSE195814,2,286,51,-0.13887500,0.01504886
+All transitions,Top-512 residual correlation,Without language,GSE197268,8,280,51,-0.09339750,0.01415714
+All transitions,Top-512 residual correlation,Without language,GSE207192,11,277,51,0.00137909,0.01229878
+All transitions,Top-512 residual correlation,Without language,GSE210079,8,280,51,0.08237625,0.01071060
+All transitions,Top-512 residual correlation,Without language,GSE217245,11,277,51,0.03300818,0.01167860
+All transitions,Top-512 residual correlation,Without language,GSE218985,4,284,51,0.01945000,0.01194444
+All transitions,Top-512 residual correlation,Without language,GSE223071,10,278,51,0.19272300,0.00854693
+All transitions,Top-512 residual correlation,Without language,GSE224550,11,277,51,0.02816545,0.01177355
+All transitions,Top-512 residual correlation,Without language,GSE230033,1,287,51,0.07179000,0.01091817
+All transitions,Top-512 residual correlation,Without language,GSE232822,2,286,51,0.19617500,0.00847925
+All transitions,Top-512 residual correlation,Without language,GSE235760,8,280,51,0.00682625,0.01219197
+All transitions,Top-512 residual correlation,Without language,GSE244180,2,286,51,0.03495500,0.01164042
+All transitions,Top-512 residual correlation,Without language,GSE246490,10,278,51,0.01262000,0.01207837
+All transitions,Top-512 residual correlation,Without language,GSE249316,2,286,51,0.01615000,0.01200915
+All transitions,Top-512 residual correlation,Without language,GSE253352,8,280,51,0.00254125,0.01227599
+All transitions,Top-512 residual correlation,Without language,GSE259352,7,281,51,0.05640857,0.01121977
+All transitions,Top-512 residual correlation,Without language,GSE261235,10,278,51,-0.02410600,0.01279848
+All transitions,Top-512 residual correlation,Without language,GSE262072,11,277,51,0.01049636,0.01212001
+All transitions,Top-512 residual correlation,Without language,GSE262686,2,286,51,0.04890500,0.01136689
+All transitions,Top-512 residual correlation,Without language,GSE263256,7,281,51,-0.07311857,0.01375951
+All transitions,Top-512 residual correlation,Without language,GSE263931,11,277,51,-0.02354818,0.01278755
+All transitions,Top-512 residual correlation,Without language,GSE266486,10,278,51,0.02194700,0.01189548
+All transitions,Top-512 residual correlation,Without language,GSE271915,10,278,51,-0.03632300,0.01303803
+All transitions,Top-512 residual correlation,Without language,GSE272886,2,286,51,0.06851000,0.01098248
+All transitions,Top-512 residual correlation,Without language,GSE274905,1,287,51,-0.21213000,0.01648523
+All transitions,Top-512 residual correlation,Without language,GSE279945,1,287,51,0.00481000,0.01223150
+All transitions,Top-512 residual correlation,Without language,GSE289201,2,286,51,0.01090500,0.01211199
+All transitions,Top-512 residual correlation,Without language,GSE289395,14,274,51,-0.05696786,0.01344283
+All transitions,Top-512 residual correlation,Without language,GSE290722,8,280,51,0.03214000,0.01169562
+All transitions,Top-512 residual correlation,Without language,GSE294601,9,279,51,-0.12073444,0.01469316
+All transitions,Top-512 residual correlation,Without language,GSE296419,10,278,51,0.00258600,0.01227511
+All transitions,Top-512 residual correlation,Without language,GSE302504,7,281,51,0.06626286,0.01102654
+All transitions,Top-512 residual correlation,Without language,GSE304878,8,280,51,0.00489500,0.01222984
+All transitions,Top-512 residual correlation,Without language,GSE305987,2,286,51,-0.10269000,0.01433935
+All transitions,Top-512 residual correlation,Without language,GSE309443,6,282,51,0.04975833,0.01135016
+All transitions,Top-512 residual correlation,Without language,GSE309799,2,286,51,-0.01285000,0.01257778
+All transitions,Top-512 residual correlation,Without language,GSE310399,2,286,51,-0.12437000,0.01476444
+All transitions,Top-512 residual correlation,Without language,GSE314342,2,286,51,0.05657000,0.01121660
+All transitions,Top-512 residual correlation,Without language,GSE324824,9,279,51,0.01010444,0.01212769
+All transitions,Top-512 residual correlation,Without language,GSE339293,2,286,51,-0.04038500,0.01311768
+All transitions,Top-512 residual correlation,Without language,GSE349791,1,287,51,0.01585000,0.01201503
+All transitions,Top-512 residual correlation,Without language,GSE351007,2,286,51,0.16435000,0.00910327
+All transitions,Top-512 residual correlation,Without language,GSE354023,1,287,51,-0.07480000,0.01379248
+All transitions,Top-512 residual correlation,Without language,SCP1064_FrangiehIzar2021,2,286,51,0.04615500,0.01142082
+All transitions,Top-512 residual correlation,Without language,Zenodo14732727,10,278,51,-0.02884300,0.01289137
+All transitions,Top-512 residual correlation,Coexpr-SVD,E-MTAB-13204,2,286,51,0.00127000,0.08003608
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE119450,2,286,51,0.16738000,0.07677902
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE143417,2,286,51,0.02382500,0.07959383
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE153056,7,281,51,0.19619143,0.07621409
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE190604,2,286,51,0.20363000,0.07606824
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE192998,2,286,51,-0.20295000,0.08404040
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE193736,2,286,51,0.17007000,0.07672628
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE195814,2,286,51,0.11051500,0.07789402
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE197268,8,280,51,-0.05441125,0.08112787
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE207192,11,277,51,0.11761182,0.07775487
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE210079,8,280,51,0.09654625,0.07816792
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE217245,11,277,51,0.06144455,0.07885619
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE218985,4,284,51,0.15414750,0.07703849
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE223071,10,278,51,0.02245800,0.07962063
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE224550,11,277,51,0.16677636,0.07679086
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE230033,1,287,51,0.07846000,0.07852255
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE232822,2,286,51,0.16669500,0.07679246
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE235760,8,280,51,0.12134125,0.07768175
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE244180,2,286,51,0.21982000,0.07575079
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE246490,10,278,51,-0.00895400,0.08023655
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE249316,2,286,51,0.18710000,0.07639236
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE253352,8,280,51,-0.01942875,0.08044194
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE259352,7,281,51,0.17835429,0.07656384
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE261235,10,278,51,0.00499200,0.07996310
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE262072,11,277,51,0.00785818,0.07990690
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE262686,2,286,51,0.11216000,0.07786177
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE263256,7,281,51,0.07160143,0.07865704
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE263931,11,277,51,0.00429364,0.07997680
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE266486,10,278,51,0.01828200,0.07970252
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE271915,10,278,51,0.14117700,0.07729281
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE272886,2,286,51,0.33176500,0.07355579
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE274905,1,287,51,-0.01207000,0.08029765
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE279945,1,287,51,0.04539000,0.07917099
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE289201,2,286,51,0.01600000,0.07974726
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE289395,14,274,51,0.18587571,0.07641636
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE290722,8,280,51,0.14057500,0.07730461
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE294601,9,279,51,-0.11238778,0.08226467
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE296419,10,278,51,-0.04780900,0.08099842
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE302504,7,281,51,0.27825429,0.07460502
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE304878,8,280,51,-0.01209375,0.08029812
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE305987,2,286,51,0.10997500,0.07790461
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE309443,6,282,51,0.15119500,0.07709638
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE309799,2,286,51,0.38823500,0.07244853
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE310399,2,286,51,-0.05800000,0.08119824
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE314342,2,286,51,-0.10492500,0.08211834
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE324824,9,279,51,0.15473111,0.07702704
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE339293,2,286,51,0.07834500,0.07852481
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE349791,1,287,51,0.00763000,0.07991138
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE351007,2,286,51,0.02665500,0.07953834
+All transitions,Top-512 residual correlation,Coexpr-SVD,GSE354023,1,287,51,0.02306000,0.07960883
+All transitions,Top-512 residual correlation,Coexpr-SVD,SCP1064_FrangiehIzar2021,2,286,51,-0.03674500,0.08078148
+All transitions,Top-512 residual correlation,Coexpr-SVD,Zenodo14732727,10,278,51,0.01119800,0.07984142
+All transitions,Transcriptome-wide correlation,Without language,E-MTAB-13204,2,286,51,0.04560500,0.01363794
+All transitions,Transcriptome-wide correlation,Without language,GSE119450,2,286,51,0.02952000,0.01395333
+All transitions,Transcriptome-wide correlation,Without language,GSE143417,2,286,51,0.00473500,0.01443931
+All transitions,Transcriptome-wide correlation,Without language,GSE153056,7,281,51,-0.01399286,0.01480652
+All transitions,Transcriptome-wide correlation,Without language,GSE190604,2,286,51,0.06897000,0.01317980
+All transitions,Transcriptome-wide correlation,Without language,GSE192998,2,286,51,-0.07043000,0.01591313
+All transitions,Transcriptome-wide correlation,Without language,GSE193736,2,286,51,0.02983000,0.01394725
+All transitions,Transcriptome-wide correlation,Without language,GSE195814,2,286,51,-0.03741500,0.01526578
+All transitions,Transcriptome-wide correlation,Without language,GSE197268,8,280,51,-0.01994750,0.01492328
+All transitions,Transcriptome-wide correlation,Without language,GSE207192,11,277,51,0.01961545,0.01414754
+All transitions,Transcriptome-wide correlation,Without language,GSE210079,8,280,51,0.06139250,0.01332838
+All transitions,Transcriptome-wide correlation,Without language,GSE217245,11,277,51,0.02198091,0.01410116
+All transitions,Transcriptome-wide correlation,Without language,GSE218985,4,284,51,-0.00707000,0.01467078
+All transitions,Transcriptome-wide correlation,Without language,GSE223071,10,278,51,0.01990800,0.01414180
+All transitions,Transcriptome-wide correlation,Without language,GSE224550,11,277,51,0.04443364,0.01366091
+All transitions,Transcriptome-wide correlation,Without language,GSE230033,1,287,51,0.00777000,0.01437980
+All transitions,Transcriptome-wide correlation,Without language,GSE232822,2,286,51,0.07289000,0.01310294
+All transitions,Transcriptome-wide correlation,Without language,GSE235760,8,280,51,0.01630250,0.01421250
+All transitions,Transcriptome-wide correlation,Without language,GSE244180,2,286,51,0.03339500,0.01387735
+All transitions,Transcriptome-wide correlation,Without language,GSE246490,10,278,51,0.03851700,0.01377692
+All transitions,Transcriptome-wide correlation,Without language,GSE249316,2,286,51,0.01920000,0.01415568
+All transitions,Transcriptome-wide correlation,Without language,GSE253352,8,280,51,0.08240250,0.01291642
+All transitions,Transcriptome-wide correlation,Without language,GSE259352,7,281,51,0.00187143,0.01449546
+All transitions,Transcriptome-wide correlation,Without language,GSE261235,10,278,51,-0.00585900,0.01464704
+All transitions,Transcriptome-wide correlation,Without language,GSE262072,11,277,51,0.09038818,0.01275984
+All transitions,Transcriptome-wide correlation,Without language,GSE262686,2,286,51,0.03602500,0.01382578
+All transitions,Transcriptome-wide correlation,Without language,GSE263256,7,281,51,-0.02158714,0.01495543
+All transitions,Transcriptome-wide correlation,Without language,GSE263931,11,277,51,0.00591091,0.01441625
+All transitions,Transcriptome-wide correlation,Without language,GSE266486,10,278,51,0.04128500,0.01372264
+All transitions,Transcriptome-wide correlation,Without language,GSE271915,10,278,51,0.01014700,0.01433319
+All transitions,Transcriptome-wide correlation,Without language,GSE272886,2,286,51,0.01474500,0.01424304
+All transitions,Transcriptome-wide correlation,Without language,GSE274905,1,287,51,-0.09351000,0.01636568
+All transitions,Transcriptome-wide correlation,Without language,GSE279945,1,287,51,-0.01842000,0.01489333
+All transitions,Transcriptome-wide correlation,Without language,GSE289201,2,286,51,0.05389500,0.01347539
+All transitions,Transcriptome-wide correlation,Without language,GSE289395,14,274,51,-0.00630857,0.01465585
+All transitions,Transcriptome-wide correlation,Without language,GSE290722,8,280,51,0.02966500,0.01395049
+All transitions,Transcriptome-wide correlation,Without language,GSE294601,9,279,51,0.02365556,0.01406832
+All transitions,Transcriptome-wide correlation,Without language,GSE296419,10,278,51,0.02263800,0.01408827
+All transitions,Transcriptome-wide correlation,Without language,GSE302504,7,281,51,0.04267000,0.01369549
+All transitions,Transcriptome-wide correlation,Without language,GSE304878,8,280,51,0.02680125,0.01400664
+All transitions,Transcriptome-wide correlation,Without language,GSE305987,2,286,51,-0.06649500,0.01583598
+All transitions,Transcriptome-wide correlation,Without language,GSE309443,6,282,51,0.00486000,0.01443686
+All transitions,Transcriptome-wide correlation,Without language,GSE309799,2,286,51,-0.02341000,0.01499117
+All transitions,Transcriptome-wide correlation,Without language,GSE310399,2,286,51,-0.02936000,0.01510784
+All transitions,Transcriptome-wide correlation,Without language,GSE314342,2,286,51,-0.01162000,0.01476000
+All transitions,Transcriptome-wide correlation,Without language,GSE324824,9,279,51,0.00795111,0.01437625
+All transitions,Transcriptome-wide correlation,Without language,GSE339293,2,286,51,0.00115500,0.01450951
+All transitions,Transcriptome-wide correlation,Without language,GSE349791,1,287,51,-0.02231000,0.01496961
+All transitions,Transcriptome-wide correlation,Without language,GSE351007,2,286,51,0.04617000,0.01362686
+All transitions,Transcriptome-wide correlation,Without language,GSE354023,1,287,51,0.06411000,0.01327510
+All transitions,Transcriptome-wide correlation,Without language,SCP1064_FrangiehIzar2021,2,286,51,0.02365500,0.01406833
+All transitions,Transcriptome-wide correlation,Without language,Zenodo14732727,10,278,51,0.02480900,0.01404570
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,E-MTAB-13204,2,286,51,0.05318000,0.06342006
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE119450,2,286,51,0.12629500,0.06198643
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE143417,2,286,51,-0.01478500,0.06475271
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE153056,7,281,51,0.12483571,0.06201505
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE190604,2,286,51,0.15435500,0.06143624
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE192998,2,286,51,-0.20017500,0.06838780
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE193736,2,286,51,0.07351500,0.06302133
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE195814,2,286,51,0.10205500,0.06246173
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE197268,8,280,51,0.03851875,0.06370754
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE207192,11,277,51,-0.00304636,0.06452254
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE210079,8,280,51,0.21912000,0.06016633
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE217245,11,277,51,0.02038636,0.06406307
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE218985,4,284,51,0.00819750,0.06430207
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE223071,10,278,51,0.01933600,0.06408367
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE224550,11,277,51,0.13858545,0.06174544
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE230033,1,287,51,0.10043000,0.06249359
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE232822,2,286,51,0.16075000,0.06131084
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE235760,8,280,51,0.18042500,0.06092506
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE244180,2,286,51,0.15995500,0.06132643
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE246490,10,278,51,-0.00953500,0.06464977
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE249316,2,286,51,0.16502000,0.06122712
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE253352,8,280,51,-0.04732375,0.06539072
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE259352,7,281,51,0.06947000,0.06310065
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE261235,10,278,51,0.06466700,0.06319482
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE262072,11,277,51,0.01410636,0.06418621
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE262686,2,286,51,0.11015500,0.06230290
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE263256,7,281,51,0.00160286,0.06443138
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE263931,11,277,51,0.08321000,0.06283124
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE266486,10,278,51,0.01863700,0.06409737
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE271915,10,278,51,0.08106500,0.06287329
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE272886,2,286,51,0.17918000,0.06094947
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE274905,1,287,51,0.03594000,0.06375810
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE279945,1,287,51,0.09318000,0.06263575
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE289201,2,286,51,-0.07348500,0.06590369
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE289395,14,274,51,0.11623714,0.06218364
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE290722,8,280,51,0.10628250,0.06237883
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE294601,9,279,51,0.02348778,0.06400226
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE296419,10,278,51,-0.06279200,0.06569402
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE302504,7,281,51,0.14321714,0.06165463
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE304878,8,280,51,0.03390625,0.06379798
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE305987,2,286,51,0.09226000,0.06265379
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE309443,6,282,51,0.11949167,0.06211983
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE309799,2,286,51,0.18345000,0.06086575
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE310399,2,286,51,0.02998000,0.06387496
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE314342,2,286,51,-0.02638000,0.06498006
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE324824,9,279,51,0.08812667,0.06273483
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE339293,2,286,51,0.08299500,0.06283545
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE349791,1,287,51,0.05841000,0.06331751
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE351007,2,286,51,0.08941000,0.06270967
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,GSE354023,1,287,51,0.01470000,0.06417457
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,SCP1064_FrangiehIzar2021,2,286,51,-0.03752000,0.06519849
+All transitions,Transcriptome-wide correlation,Coexpr-SVD,Zenodo14732727,10,278,51,-0.01548200,0.06476637
+All transitions,Top-20 sign agreement,Without language,E-MTAB-13204,2,286,51,0.07500000,-0.00681963
+All transitions,Top-20 sign agreement,Without language,GSE119450,2,286,51,0.07500000,-0.00681963
+All transitions,Top-20 sign agreement,Without language,GSE143417,2,286,51,0.07500000,-0.00681963
+All transitions,Top-20 sign agreement,Without language,GSE153056,7,281,51,0.01428571,-0.00562916
+All transitions,Top-20 sign agreement,Without language,GSE190604,2,286,51,0.07500000,-0.00681963
+All transitions,Top-20 sign agreement,Without language,GSE192998,2,286,51,-0.05000000,-0.00436865
+All transitions,Top-20 sign agreement,Without language,GSE193736,2,286,51,0.05000000,-0.00632944
+All transitions,Top-20 sign agreement,Without language,GSE195814,2,286,51,0.00000000,-0.00534904
+All transitions,Top-20 sign agreement,Without language,GSE197268,8,280,51,-0.06250000,-0.00412355
+All transitions,Top-20 sign agreement,Without language,GSE207192,11,277,51,-0.02727273,-0.00481428
+All transitions,Top-20 sign agreement,Without language,GSE210079,8,280,51,0.02500000,-0.00583924
+All transitions,Top-20 sign agreement,Without language,GSE217245,11,277,51,0.01363636,-0.00561642
+All transitions,Top-20 sign agreement,Without language,GSE218985,4,284,51,-0.07500000,-0.00387846
+All transitions,Top-20 sign agreement,Without language,GSE223071,10,278,51,-0.12000000,-0.00299610
+All transitions,Top-20 sign agreement,Without language,GSE224550,11,277,51,0.00454545,-0.00543817
+All transitions,Top-20 sign agreement,Without language,GSE230033,1,287,51,0.15000000,-0.00829022
+All transitions,Top-20 sign agreement,Without language,GSE232822,2,286,51,0.02500000,-0.00583924
+All transitions,Top-20 sign agreement,Without language,GSE235760,8,280,51,-0.02500000,-0.00485885
+All transitions,Top-20 sign agreement,Without language,GSE244180,2,286,51,0.00000000,-0.00534904
+All transitions,Top-20 sign agreement,Without language,GSE246490,10,278,51,0.00000000,-0.00534904
+All transitions,Top-20 sign agreement,Without language,GSE249316,2,286,51,-0.02500000,-0.00485885
+All transitions,Top-20 sign agreement,Without language,GSE253352,8,280,51,-0.09375000,-0.00351081
+All transitions,Top-20 sign agreement,Without language,GSE259352,7,281,51,0.03571429,-0.00604932
+All transitions,Top-20 sign agreement,Without language,GSE261235,10,278,51,-0.04500000,-0.00446669
+All transitions,Top-20 sign agreement,Without language,GSE262072,11,277,51,0.00000000,-0.00534904
+All transitions,Top-20 sign agreement,Without language,GSE262686,2,286,51,0.22500000,-0.00976081
+All transitions,Top-20 sign agreement,Without language,GSE263256,7,281,51,-0.08571429,-0.00366837
+All transitions,Top-20 sign agreement,Without language,GSE263931,11,277,51,-0.05000000,-0.00436865
+All transitions,Top-20 sign agreement,Without language,GSE266486,10,278,51,-0.01500000,-0.00505493
+All transitions,Top-20 sign agreement,Without language,GSE271915,10,278,51,-0.03500000,-0.00466277
+All transitions,Top-20 sign agreement,Without language,GSE272886,2,286,51,0.10000000,-0.00730983
+All transitions,Top-20 sign agreement,Without language,GSE274905,1,287,51,-0.15000000,-0.00240787
+All transitions,Top-20 sign agreement,Without language,GSE279945,1,287,51,-0.05000000,-0.00436865
+All transitions,Top-20 sign agreement,Without language,GSE289201,2,286,51,0.05000000,-0.00632944
+All transitions,Top-20 sign agreement,Without language,GSE289395,14,274,51,-0.03214286,-0.00471879
+All transitions,Top-20 sign agreement,Without language,GSE290722,8,280,51,0.00000000,-0.00534904
+All transitions,Top-20 sign agreement,Without language,GSE294601,9,279,51,-0.08333333,-0.00371506
+All transitions,Top-20 sign agreement,Without language,GSE296419,10,278,51,-0.05500000,-0.00427061
+All transitions,Top-20 sign agreement,Without language,GSE302504,7,281,51,0.01428571,-0.00562916
+All transitions,Top-20 sign agreement,Without language,GSE304878,8,280,51,-0.07500000,-0.00387846
+All transitions,Top-20 sign agreement,Without language,GSE305987,2,286,51,-0.15000000,-0.00240787
+All transitions,Top-20 sign agreement,Without language,GSE309443,6,282,51,0.05833333,-0.00649283
+All transitions,Top-20 sign agreement,Without language,GSE309799,2,286,51,0.22500000,-0.00976081
+All transitions,Top-20 sign agreement,Without language,GSE310399,2,286,51,-0.07500000,-0.00387846
+All transitions,Top-20 sign agreement,Without language,GSE314342,2,286,51,0.05000000,-0.00632944
+All transitions,Top-20 sign agreement,Without language,GSE324824,9,279,51,-0.03888889,-0.00458652
+All transitions,Top-20 sign agreement,Without language,GSE339293,2,286,51,-0.10000000,-0.00338826
+All transitions,Top-20 sign agreement,Without language,GSE349791,1,287,51,0.05000000,-0.00632944
+All transitions,Top-20 sign agreement,Without language,GSE351007,2,286,51,0.12500000,-0.00780002
+All transitions,Top-20 sign agreement,Without language,GSE354023,1,287,51,-0.20000000,-0.00142748
+All transitions,Top-20 sign agreement,Without language,SCP1064_FrangiehIzar2021,2,286,51,-0.02500000,-0.00485885
+All transitions,Top-20 sign agreement,Without language,Zenodo14732727,10,278,51,-0.04500000,-0.00446669
+All transitions,Top-20 sign agreement,Coexpr-SVD,E-MTAB-13204,2,286,51,-0.05000000,-0.02324979
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE119450,2,286,51,-0.00000000,-0.02423019
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE143417,2,286,51,-0.02500000,-0.02373999
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE153056,7,281,51,0.07857143,-0.02577080
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE190604,2,286,51,0.02500000,-0.02472038
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE192998,2,286,51,-0.07500000,-0.02275960
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE193736,2,286,51,0.15000000,-0.02717136
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE195814,2,286,51,0.02500000,-0.02472038
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE197268,8,280,51,-0.05625000,-0.02312725
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE207192,11,277,51,0.03636364,-0.02494320
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE210079,8,280,51,-0.03125000,-0.02361744
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE217245,11,277,51,-0.01818182,-0.02387368
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE218985,4,284,51,-0.03750000,-0.02349489
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE223071,10,278,51,-0.18000000,-0.02070078
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE224550,11,277,51,0.07272727,-0.02565621
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE230033,1,287,51,-0.10000000,-0.02226940
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE232822,2,286,51,0.10000000,-0.02619097
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE235760,8,280,51,-0.01250000,-0.02398509
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE244180,2,286,51,-0.10000000,-0.02226940
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE246490,10,278,51,0.00500000,-0.02432823
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE249316,2,286,51,0.00000000,-0.02423019
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE253352,8,280,51,-0.08750000,-0.02251450
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE259352,7,281,51,0.06428571,-0.02549069
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE261235,10,278,51,-0.10000000,-0.02226940
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE262072,11,277,51,0.00454545,-0.02431931
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE262686,2,286,51,0.05000000,-0.02521058
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE263256,7,281,51,0.01428571,-0.02451030
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE263931,11,277,51,-0.00909091,-0.02405193
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE266486,10,278,51,-0.05500000,-0.02315176
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE271915,10,278,51,0.01500000,-0.02452430
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE272886,2,286,51,-0.12500000,-0.02177921
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE274905,1,287,51,-0.05000000,-0.02324979
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE279945,1,287,51,0.00000000,-0.02423019
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE289201,2,286,51,0.00000000,-0.02423019
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE289395,14,274,51,0.01428571,-0.02451030
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE290722,8,280,51,-0.00625000,-0.02410764
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE294601,9,279,51,-0.10555556,-0.02216047
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE296419,10,278,51,-0.19000000,-0.02050470
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE302504,7,281,51,-0.00714286,-0.02409013
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE304878,8,280,51,-0.10625000,-0.02214685
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE305987,2,286,51,-0.02500000,-0.02373999
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE309443,6,282,51,0.05833333,-0.02537398
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE309799,2,286,51,-0.07500000,-0.02275960
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE310399,2,286,51,-0.02500000,-0.02373999
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE314342,2,286,51,0.05000000,-0.02521058
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE324824,9,279,51,-0.06666667,-0.02292300
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE339293,2,286,51,-0.17500000,-0.02079881
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE349791,1,287,51,0.10000000,-0.02619097
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE351007,2,286,51,-0.05000000,-0.02324979
+All transitions,Top-20 sign agreement,Coexpr-SVD,GSE354023,1,287,51,0.05000000,-0.02521058
+All transitions,Top-20 sign agreement,Coexpr-SVD,SCP1064_FrangiehIzar2021,2,286,51,-0.15000000,-0.02128901
+All transitions,Top-20 sign agreement,Coexpr-SVD,Zenodo14732727,10,278,51,-0.05500000,-0.02315176
+Held-out perturbations,Top-512 residual correlation,Without language,E-MTAB-13204,2,94,30,0.10700000,0.01116568
+Held-out perturbations,Top-512 residual correlation,Without language,GSE119450,2,94,30,0.05494000,0.01290102
+Held-out perturbations,Top-512 residual correlation,Without language,GSE143417,2,94,30,0.03900000,0.01343235
+Held-out perturbations,Top-512 residual correlation,Without language,GSE153056,7,89,30,-0.02682286,0.01562644
+Held-out perturbations,Top-512 residual correlation,Without language,GSE190604,2,94,30,0.14175000,0.01000735
+Held-out perturbations,Top-512 residual correlation,Without language,GSE192998,2,94,30,-0.03766500,0.01598785
+Held-out perturbations,Top-512 residual correlation,Without language,GSE193736,2,94,30,0.14474000,0.00990768
+Held-out perturbations,Top-512 residual correlation,Without language,GSE195814,2,94,30,-0.13887500,0.01936152
+Held-out perturbations,Top-512 residual correlation,Without language,GSE218985,4,92,30,0.01945000,0.01408402
+Held-out perturbations,Top-512 residual correlation,Without language,GSE232822,2,94,30,0.19617500,0.00819318
+Held-out perturbations,Top-512 residual correlation,Without language,GSE244180,2,94,30,0.03495500,0.01356718
+Held-out perturbations,Top-512 residual correlation,Without language,GSE249316,2,94,30,0.01615000,0.01419402
+Held-out perturbations,Top-512 residual correlation,Without language,GSE259352,7,89,30,0.05640857,0.01285206
+Held-out perturbations,Top-512 residual correlation,Without language,GSE262686,2,94,30,0.04890500,0.01310218
+Held-out perturbations,Top-512 residual correlation,Without language,GSE263256,7,89,30,-0.07311857,0.01716963
+Held-out perturbations,Top-512 residual correlation,Without language,GSE272886,2,94,30,0.06851000,0.01244868
+Held-out perturbations,Top-512 residual correlation,Without language,GSE274905,1,95,30,-0.21213000,0.02180335
+Held-out perturbations,Top-512 residual correlation,Without language,GSE279945,1,95,30,0.00481000,0.01457202
+Held-out perturbations,Top-512 residual correlation,Without language,GSE289201,2,94,30,0.01090500,0.01436885
+Held-out perturbations,Top-512 residual correlation,Without language,GSE289395,14,82,30,-0.05696786,0.01663128
+Held-out perturbations,Top-512 residual correlation,Without language,GSE302504,7,89,30,0.06626286,0.01252359
+Held-out perturbations,Top-512 residual correlation,Without language,GSE305987,2,94,30,-0.10269000,0.01815535
+Held-out perturbations,Top-512 residual correlation,Without language,GSE309443,6,90,30,0.04975833,0.01307374
+Held-out perturbations,Top-512 residual correlation,Without language,GSE309799,2,94,30,-0.01285000,0.01516068
+Held-out perturbations,Top-512 residual correlation,Without language,GSE310399,2,94,30,-0.12437000,0.01887802
+Held-out perturbations,Top-512 residual correlation,Without language,GSE314342,2,94,30,0.05657000,0.01284668
+Held-out perturbations,Top-512 residual correlation,Without language,GSE339293,2,94,30,-0.04038500,0.01607852
+Held-out perturbations,Top-512 residual correlation,Without language,GSE349791,1,95,30,0.01585000,0.01420402
+Held-out perturbations,Top-512 residual correlation,Without language,GSE351007,2,94,30,0.16435000,0.00925402
+Held-out perturbations,Top-512 residual correlation,Without language,GSE354023,1,95,30,-0.07480000,0.01722568
+Held-out perturbations,Top-512 residual correlation,Without language,SCP1064_FrangiehIzar2021,2,94,30,0.04615500,0.01319385
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,E-MTAB-13204,2,94,30,0.00127000,0.10630599
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE119450,2,94,30,0.16738000,0.10076899
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE143417,2,94,30,0.02382500,0.10555415
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE153056,7,89,30,0.19619143,0.09980861
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE190604,2,94,30,0.20363000,0.09956065
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE192998,2,94,30,-0.20295000,0.11311332
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE193736,2,94,30,0.17007000,0.10067932
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE195814,2,94,30,0.11051500,0.10266449
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE218985,4,92,30,0.15414750,0.10121007
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE232822,2,94,30,0.16669500,0.10079182
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE244180,2,94,30,0.21982000,0.09902099
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE249316,2,94,30,0.18710000,0.10011165
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE259352,7,89,30,0.17835429,0.10040318
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE262686,2,94,30,0.11216000,0.10260965
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE263256,7,89,30,0.07160143,0.10396161
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE272886,2,94,30,0.33176500,0.09528949
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE274905,1,95,30,-0.01207000,0.10675065
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE279945,1,95,30,0.04539000,0.10483532
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE289201,2,94,30,0.01600000,0.10581499
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE289395,14,82,30,0.18587571,0.10015246
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE302504,7,89,30,0.27825429,0.09707318
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE305987,2,94,30,0.10997500,0.10268249
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE309443,6,90,30,0.15119500,0.10130849
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE309799,2,94,30,0.38823500,0.09340715
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE310399,2,94,30,-0.05800000,0.10828165
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE314342,2,94,30,-0.10492500,0.10984582
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE339293,2,94,30,0.07834500,0.10373682
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE349791,1,95,30,0.00763000,0.10609399
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE351007,2,94,30,0.02665500,0.10545982
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,GSE354023,1,95,30,0.02306000,0.10557965
+Held-out perturbations,Top-512 residual correlation,Coexpr-SVD,SCP1064_FrangiehIzar2021,2,94,30,-0.03674500,0.10757315
+Held-out perturbations,Transcriptome-wide correlation,Without language,E-MTAB-13204,2,94,30,0.04560500,0.00419226
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE119450,2,94,30,0.02952000,0.00472843
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE143417,2,94,30,0.00473500,0.00555460
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE153056,7,89,30,-0.01399286,0.00617886
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE190604,2,94,30,0.06897000,0.00341343
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE192998,2,94,30,-0.07043000,0.00806010
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE193736,2,94,30,0.02983000,0.00471810
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE195814,2,94,30,-0.03741500,0.00695960
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE218985,4,92,30,-0.00707000,0.00594810
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE232822,2,94,30,0.07289000,0.00328276
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE244180,2,94,30,0.03339500,0.00459926
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE249316,2,94,30,0.01920000,0.00507243
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE259352,7,89,30,0.00187143,0.00565005
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE262686,2,94,30,0.03602500,0.00451160
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE263256,7,89,30,-0.02158714,0.00643200
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE272886,2,94,30,0.01474500,0.00522093
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE274905,1,95,30,-0.09351000,0.00882943
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE279945,1,95,30,-0.01842000,0.00632643
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE289201,2,94,30,0.05389500,0.00391593
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE289395,14,82,30,-0.00630857,0.00592271
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE302504,7,89,30,0.04267000,0.00429010
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE305987,2,94,30,-0.06649500,0.00792893
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE309443,6,90,30,0.00486000,0.00555043
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE309799,2,94,30,-0.02341000,0.00649276
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE310399,2,94,30,-0.02936000,0.00669110
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE314342,2,94,30,-0.01162000,0.00609976
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE339293,2,94,30,0.00115500,0.00567393
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE349791,1,95,30,-0.02231000,0.00645610
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE351007,2,94,30,0.04617000,0.00417343
+Held-out perturbations,Transcriptome-wide correlation,Without language,GSE354023,1,95,30,0.06411000,0.00357543
+Held-out perturbations,Transcriptome-wide correlation,Without language,SCP1064_FrangiehIzar2021,2,94,30,0.02365500,0.00492393
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,E-MTAB-13204,2,94,30,0.05318000,0.07141040
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE119450,2,94,30,0.12629500,0.06897323
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE143417,2,94,30,-0.01478500,0.07367590
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE153056,7,89,30,0.12483571,0.06902188
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE190604,2,94,30,0.15435500,0.06803790
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE192998,2,94,30,-0.20017500,0.07985557
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE193736,2,94,30,0.07351500,0.07073257
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE195814,2,94,30,0.10205500,0.06978123
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE218985,4,92,30,0.00819750,0.07290982
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE232822,2,94,30,0.16075000,0.06782473
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE244180,2,94,30,0.15995500,0.06785123
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE249316,2,94,30,0.16502000,0.06768240
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE259352,7,89,30,0.06947000,0.07086740
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE262686,2,94,30,0.11015500,0.06951123
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE263256,7,89,30,0.00160286,0.07312964
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE272886,2,94,30,0.17918000,0.06721040
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE274905,1,95,30,0.03594000,0.07198507
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE279945,1,95,30,0.09318000,0.07007707
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE289201,2,94,30,-0.07348500,0.07563257
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE289395,14,82,30,0.11623714,0.06930850
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE302504,7,89,30,0.14321714,0.06840916
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE305987,2,94,30,0.09226000,0.07010773
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE309443,6,90,30,0.11949167,0.06920001
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE309799,2,94,30,0.18345000,0.06706807
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE310399,2,94,30,0.02998000,0.07218373
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE314342,2,94,30,-0.02638000,0.07406240
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE339293,2,94,30,0.08299500,0.07041657
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE349791,1,95,30,0.05841000,0.07123607
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE351007,2,94,30,0.08941000,0.07020273
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,GSE354023,1,95,30,0.01470000,0.07269307
+Held-out perturbations,Transcriptome-wide correlation,Coexpr-SVD,SCP1064_FrangiehIzar2021,2,94,30,-0.03752000,0.07443373
+Held-out perturbations,Top-20 sign agreement,Without language,E-MTAB-13204,2,94,30,0.07500000,0.00765873
+Held-out perturbations,Top-20 sign agreement,Without language,GSE119450,2,94,30,0.07500000,0.00765873
+Held-out perturbations,Top-20 sign agreement,Without language,GSE143417,2,94,30,0.07500000,0.00765873
+Held-out perturbations,Top-20 sign agreement,Without language,GSE153056,7,89,30,0.01428571,0.00968254
+Held-out perturbations,Top-20 sign agreement,Without language,GSE190604,2,94,30,0.07500000,0.00765873
+Held-out perturbations,Top-20 sign agreement,Without language,GSE192998,2,94,30,-0.05000000,0.01182540
+Held-out perturbations,Top-20 sign agreement,Without language,GSE193736,2,94,30,0.05000000,0.00849206
+Held-out perturbations,Top-20 sign agreement,Without language,GSE195814,2,94,30,0.00000000,0.01015873
+Held-out perturbations,Top-20 sign agreement,Without language,GSE218985,4,92,30,-0.07500000,0.01265873
+Held-out perturbations,Top-20 sign agreement,Without language,GSE232822,2,94,30,0.02500000,0.00932540
+Held-out perturbations,Top-20 sign agreement,Without language,GSE244180,2,94,30,0.00000000,0.01015873
+Held-out perturbations,Top-20 sign agreement,Without language,GSE249316,2,94,30,-0.02500000,0.01099206
+Held-out perturbations,Top-20 sign agreement,Without language,GSE259352,7,89,30,0.03571429,0.00896825
+Held-out perturbations,Top-20 sign agreement,Without language,GSE262686,2,94,30,0.22500000,0.00265873
+Held-out perturbations,Top-20 sign agreement,Without language,GSE263256,7,89,30,-0.08571429,0.01301587
+Held-out perturbations,Top-20 sign agreement,Without language,GSE272886,2,94,30,0.10000000,0.00682540
+Held-out perturbations,Top-20 sign agreement,Without language,GSE274905,1,95,30,-0.15000000,0.01515873
+Held-out perturbations,Top-20 sign agreement,Without language,GSE279945,1,95,30,-0.05000000,0.01182540
+Held-out perturbations,Top-20 sign agreement,Without language,GSE289201,2,94,30,0.05000000,0.00849206
+Held-out perturbations,Top-20 sign agreement,Without language,GSE289395,14,82,30,-0.03214286,0.01123016
+Held-out perturbations,Top-20 sign agreement,Without language,GSE302504,7,89,30,0.01428571,0.00968254
+Held-out perturbations,Top-20 sign agreement,Without language,GSE305987,2,94,30,-0.15000000,0.01515873
+Held-out perturbations,Top-20 sign agreement,Without language,GSE309443,6,90,30,0.05833333,0.00821429
+Held-out perturbations,Top-20 sign agreement,Without language,GSE309799,2,94,30,0.22500000,0.00265873
+Held-out perturbations,Top-20 sign agreement,Without language,GSE310399,2,94,30,-0.07500000,0.01265873
+Held-out perturbations,Top-20 sign agreement,Without language,GSE314342,2,94,30,0.05000000,0.00849206
+Held-out perturbations,Top-20 sign agreement,Without language,GSE339293,2,94,30,-0.10000000,0.01349206
+Held-out perturbations,Top-20 sign agreement,Without language,GSE349791,1,95,30,0.05000000,0.00849206
+Held-out perturbations,Top-20 sign agreement,Without language,GSE351007,2,94,30,0.12500000,0.00599206
+Held-out perturbations,Top-20 sign agreement,Without language,GSE354023,1,95,30,-0.20000000,0.01682540
+Held-out perturbations,Top-20 sign agreement,Without language,SCP1064_FrangiehIzar2021,2,94,30,-0.02500000,0.01099206
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,E-MTAB-13204,2,94,30,-0.05000000,-0.00466270
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE119450,2,94,30,-0.00000000,-0.00632937
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE143417,2,94,30,-0.02500000,-0.00549603
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE153056,7,89,30,0.07857143,-0.00894841
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE190604,2,94,30,0.02500000,-0.00716270
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE192998,2,94,30,-0.07500000,-0.00382937
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE193736,2,94,30,0.15000000,-0.01132937
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE195814,2,94,30,0.02500000,-0.00716270
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE218985,4,92,30,-0.03750000,-0.00507937
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE232822,2,94,30,0.10000000,-0.00966270
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE244180,2,94,30,-0.10000000,-0.00299603
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE249316,2,94,30,0.00000000,-0.00632937
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE259352,7,89,30,0.06428571,-0.00847222
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE262686,2,94,30,0.05000000,-0.00799603
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE263256,7,89,30,0.01428571,-0.00680556
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE272886,2,94,30,-0.12500000,-0.00216270
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE274905,1,95,30,-0.05000000,-0.00466270
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE279945,1,95,30,0.00000000,-0.00632937
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE289201,2,94,30,0.00000000,-0.00632937
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE289395,14,82,30,0.01428571,-0.00680556
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE302504,7,89,30,-0.00714286,-0.00609127
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE305987,2,94,30,-0.02500000,-0.00549603
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE309443,6,90,30,0.05833333,-0.00827381
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE309799,2,94,30,-0.07500000,-0.00382937
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE310399,2,94,30,-0.02500000,-0.00549603
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE314342,2,94,30,0.05000000,-0.00799603
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE339293,2,94,30,-0.17500000,-0.00049603
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE349791,1,95,30,0.10000000,-0.00966270
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE351007,2,94,30,-0.05000000,-0.00466270
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,GSE354023,1,95,30,0.05000000,-0.00799603
+Held-out perturbations,Top-20 sign agreement,Coexpr-SVD,SCP1064_FrangiehIzar2021,2,94,30,-0.15000000,-0.00132937
+Globally unseen subset,Top-512 residual correlation,Without language,GSE143417,2,52,23,0.03900000,0.00465769
+Globally unseen subset,Top-512 residual correlation,Without language,GSE153056,4,50,23,-0.04165750,0.00816453
+Globally unseen subset,Top-512 residual correlation,Without language,GSE190604,1,53,23,0.13487000,0.00048943
+Globally unseen subset,Top-512 residual correlation,Without language,GSE192998,2,52,23,-0.03766500,0.00799095
+Globally unseen subset,Top-512 residual correlation,Without language,GSE193736,1,53,23,0.16324000,-0.00074405
+Globally unseen subset,Top-512 residual correlation,Without language,GSE218985,4,50,23,0.01945000,0.00550769
+Globally unseen subset,Top-512 residual correlation,Without language,GSE232822,2,52,23,0.19617500,-0.00217601
+Globally unseen subset,Top-512 residual correlation,Without language,GSE244180,2,52,23,0.03495500,0.00483356
+Globally unseen subset,Top-512 residual correlation,Without language,GSE249316,2,52,23,0.01615000,0.00565116
+Globally unseen subset,Top-512 residual correlation,Without language,GSE259352,7,47,23,0.05640857,0.00390079
+Globally unseen subset,Top-512 residual correlation,Without language,GSE262686,2,52,23,0.04890500,0.00422703
+Globally unseen subset,Top-512 residual correlation,Without language,GSE274905,1,53,23,-0.21213000,0.01557638
+Globally unseen subset,Top-512 residual correlation,Without language,GSE279945,1,53,23,0.00481000,0.00614421
+Globally unseen subset,Top-512 residual correlation,Without language,GSE289201,1,53,23,-0.00532000,0.00658464
+Globally unseen subset,Top-512 residual correlation,Without language,GSE289395,7,47,23,-0.00591429,0.00661048
+Globally unseen subset,Top-512 residual correlation,Without language,GSE305987,2,52,23,-0.10269000,0.01081812
+Globally unseen subset,Top-512 residual correlation,Without language,GSE309799,2,52,23,-0.01285000,0.00691203
+Globally unseen subset,Top-512 residual correlation,Without language,GSE310399,2,52,23,-0.12437000,0.01176073
+Globally unseen subset,Top-512 residual correlation,Without language,GSE314342,1,53,23,-0.13641000,0.01228421
+Globally unseen subset,Top-512 residual correlation,Without language,GSE339293,2,52,23,-0.04038500,0.00810921
+Globally unseen subset,Top-512 residual correlation,Without language,GSE349791,1,53,23,0.01585000,0.00566421
+Globally unseen subset,Top-512 residual correlation,Without language,GSE351007,2,52,23,0.16435000,-0.00079231
+Globally unseen subset,Top-512 residual correlation,Without language,GSE354023,1,53,23,-0.07480000,0.00960551
+Globally unseen subset,Top-512 residual correlation,Without language,SCP1064_FrangiehIzar2021,2,52,23,0.04615500,0.00434660
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE143417,2,52,23,0.02382500,0.09653703
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE153056,4,50,23,0.18955000,0.08933160
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE190604,1,53,23,0.27210000,0.08574247
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE192998,2,52,23,-0.20295000,0.10639682
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE193736,1,53,23,0.18129000,0.08969073
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE218985,4,50,23,0.15414750,0.09087084
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE232822,2,52,23,0.16669500,0.09032530
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE244180,2,52,23,0.21982000,0.08801551
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE249316,2,52,23,0.18710000,0.08943812
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE259352,7,47,23,0.17835429,0.08981837
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE262686,2,52,23,0.11216000,0.09269638
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE274905,1,53,23,-0.01207000,0.09809769
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE279945,1,53,23,0.04539000,0.09559943
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE289201,1,53,23,0.01105000,0.09709247
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE289395,7,47,23,0.22274000,0.08788856
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE305987,2,52,23,0.10997500,0.09279138
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE309799,2,52,23,0.38823500,0.08069312
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE310399,2,52,23,-0.05800000,0.10009464
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE314342,1,53,23,-0.04418000,0.09949377
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE339293,2,52,23,0.07834500,0.09416660
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE349791,1,53,23,0.00763000,0.09724116
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE351007,2,52,23,0.02665500,0.09641399
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,GSE354023,1,53,23,0.02306000,0.09657030
+Globally unseen subset,Top-512 residual correlation,Coexpr-SVD,SCP1064_FrangiehIzar2021,2,52,23,-0.03674500,0.09917051
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE143417,2,52,23,0.00473500,0.00237660
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE153056,4,50,23,-0.02383750,0.00361888
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE190604,1,53,23,0.05205000,0.00031943
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE192998,2,52,23,-0.07043000,0.00564464
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE193736,1,53,23,0.02874000,0.00133290
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE218985,4,50,23,-0.00707000,0.00288986
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE232822,2,52,23,0.07289000,-0.00058666
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE244180,2,52,23,0.03339500,0.00113051
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE249316,2,52,23,0.01920000,0.00174769
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE259352,7,47,23,0.00187143,0.00250110
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE262686,2,52,23,0.03602500,0.00101616
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE274905,1,53,23,-0.09351000,0.00664812
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE279945,1,53,23,-0.01842000,0.00338334
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE289201,1,53,23,0.06750000,-0.00035231
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE289395,7,47,23,0.00205286,0.00249321
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE305987,2,52,23,-0.06649500,0.00547356
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE309799,2,52,23,-0.02341000,0.00360030
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE310399,2,52,23,-0.02936000,0.00385899
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE314342,1,53,23,-0.03931000,0.00429160
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE339293,2,52,23,0.00115500,0.00253225
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE349791,1,53,23,-0.02231000,0.00355247
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE351007,2,52,23,0.04617000,0.00057508
+Globally unseen subset,Transcriptome-wide correlation,Without language,GSE354023,1,53,23,0.06411000,-0.00020492
+Globally unseen subset,Transcriptome-wide correlation,Without language,SCP1064_FrangiehIzar2021,2,52,23,0.02365500,0.00155399
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE143417,2,52,23,-0.01478500,0.06675876
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE153056,4,50,23,0.11413250,0.06115365
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE190604,1,53,23,0.16511000,0.05893724
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE192998,2,52,23,-0.20017500,0.07481919
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE193736,1,53,23,0.05857000,0.06356941
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE218985,4,50,23,0.00819750,0.06575952
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE232822,2,52,23,0.16075000,0.05912680
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE244180,2,52,23,0.15995500,0.05916137
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE249316,2,52,23,0.16502000,0.05894115
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE259352,7,47,23,0.06947000,0.06309550
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE262686,2,52,23,0.11015500,0.06132658
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE274905,1,53,23,0.03594000,0.06455332
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE279945,1,53,23,0.09318000,0.06206463
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE289201,1,53,23,-0.06781000,0.06906419
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE289395,7,47,23,0.11974143,0.06090978
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE305987,2,52,23,0.09226000,0.06210463
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE309799,2,52,23,0.18345000,0.05813984
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE310399,2,52,23,0.02998000,0.06481245
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE314342,1,53,23,0.02953000,0.06483202
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE339293,2,52,23,0.08299500,0.06250745
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE349791,1,53,23,0.05841000,0.06357637
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE351007,2,52,23,0.08941000,0.06222854
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,GSE354023,1,53,23,0.01470000,0.06547680
+Globally unseen subset,Transcriptome-wide correlation,Coexpr-SVD,SCP1064_FrangiehIzar2021,2,52,23,-0.03752000,0.06774724
+Globally unseen subset,Top-20 sign agreement,Without language,GSE143417,2,52,23,0.07500000,0.00217391
+Globally unseen subset,Top-20 sign agreement,Without language,GSE153056,4,50,23,0.00000000,0.00543478
+Globally unseen subset,Top-20 sign agreement,Without language,GSE190604,1,53,23,0.15000000,-0.00108696
+Globally unseen subset,Top-20 sign agreement,Without language,GSE192998,2,52,23,-0.05000000,0.00760870
+Globally unseen subset,Top-20 sign agreement,Without language,GSE193736,1,53,23,0.10000000,0.00108696
+Globally unseen subset,Top-20 sign agreement,Without language,GSE218985,4,50,23,-0.07500000,0.00869565
+Globally unseen subset,Top-20 sign agreement,Without language,GSE232822,2,52,23,0.02500000,0.00434783
+Globally unseen subset,Top-20 sign agreement,Without language,GSE244180,2,52,23,0.00000000,0.00543478
+Globally unseen subset,Top-20 sign agreement,Without language,GSE249316,2,52,23,-0.02500000,0.00652174
+Globally unseen subset,Top-20 sign agreement,Without language,GSE259352,7,47,23,0.03571429,0.00388199
+Globally unseen subset,Top-20 sign agreement,Without language,GSE262686,2,52,23,0.22500000,-0.00434783
+Globally unseen subset,Top-20 sign agreement,Without language,GSE274905,1,53,23,-0.15000000,0.01195652
+Globally unseen subset,Top-20 sign agreement,Without language,GSE279945,1,53,23,-0.05000000,0.00760870
+Globally unseen subset,Top-20 sign agreement,Without language,GSE289201,1,53,23,0.05000000,0.00326087
+Globally unseen subset,Top-20 sign agreement,Without language,GSE289395,7,47,23,0.01428571,0.00481366
+Globally unseen subset,Top-20 sign agreement,Without language,GSE305987,2,52,23,-0.15000000,0.01195652
+Globally unseen subset,Top-20 sign agreement,Without language,GSE309799,2,52,23,0.22500000,-0.00434783
+Globally unseen subset,Top-20 sign agreement,Without language,GSE310399,2,52,23,-0.07500000,0.00869565
+Globally unseen subset,Top-20 sign agreement,Without language,GSE314342,1,53,23,-0.05000000,0.00760870
+Globally unseen subset,Top-20 sign agreement,Without language,GSE339293,2,52,23,-0.10000000,0.00978261
+Globally unseen subset,Top-20 sign agreement,Without language,GSE349791,1,53,23,0.05000000,0.00326087
+Globally unseen subset,Top-20 sign agreement,Without language,GSE351007,2,52,23,0.12500000,-0.00000000
+Globally unseen subset,Top-20 sign agreement,Without language,GSE354023,1,53,23,-0.20000000,0.01413043
+Globally unseen subset,Top-20 sign agreement,Without language,SCP1064_FrangiehIzar2021,2,52,23,-0.02500000,0.00652174
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE143417,2,52,23,-0.02500000,-0.00155280
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE153056,4,50,23,0.06250000,-0.00535714
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE190604,1,53,23,0.00000000,-0.00263975
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE192998,2,52,23,-0.07500000,0.00062112
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE193736,1,53,23,0.25000000,-0.01350932
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE218985,4,50,23,-0.03750000,-0.00100932
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE232822,2,52,23,0.10000000,-0.00698758
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE244180,2,52,23,-0.10000000,0.00170807
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE249316,2,52,23,0.00000000,-0.00263975
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE259352,7,47,23,0.06428571,-0.00543478
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE262686,2,52,23,0.05000000,-0.00481366
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE274905,1,53,23,-0.05000000,-0.00046584
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE279945,1,53,23,0.00000000,-0.00263975
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE289201,1,53,23,-0.05000000,-0.00046584
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE289395,7,47,23,0.05000000,-0.00481366
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE305987,2,52,23,-0.02500000,-0.00155280
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE309799,2,52,23,-0.07500000,0.00062112
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE310399,2,52,23,-0.02500000,-0.00155280
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE314342,1,53,23,0.05000000,-0.00481366
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE339293,2,52,23,-0.17500000,0.00496894
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE349791,1,53,23,0.10000000,-0.00698758
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE351007,2,52,23,-0.05000000,-0.00046584
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,GSE354023,1,53,23,0.05000000,-0.00481366
+Globally unseen subset,Top-20 sign agreement,Coexpr-SVD,SCP1064_FrangiehIzar2021,2,52,23,-0.15000000,0.00388199
+Held-out patients,Top-512 residual correlation,Without language,GSE207192,11,85,9,0.00137909,0.00880876
+Held-out patients,Top-512 residual correlation,Without language,GSE217245,11,85,9,0.03300818,0.00529441
+Held-out patients,Top-512 residual correlation,Without language,GSE224550,11,85,9,0.02816545,0.00583249
+Held-out patients,Top-512 residual correlation,Without language,GSE230033,1,95,9,0.07179000,0.00098532
+Held-out patients,Top-512 residual correlation,Without language,GSE262072,11,85,9,0.01049636,0.00779573
+Held-out patients,Top-512 residual correlation,Without language,GSE263931,11,85,9,-0.02354818,0.01157845
+Held-out patients,Top-512 residual correlation,Without language,GSE266486,10,86,9,0.02194700,0.00652343
+Held-out patients,Top-512 residual correlation,Without language,GSE271915,10,86,9,-0.03632300,0.01299788
+Held-out patients,Top-512 residual correlation,Without language,GSE296419,10,86,9,0.00258600,0.00867466
+Held-out patients,Top-512 residual correlation,Without language,Zenodo14732727,10,86,9,-0.02884300,0.01216677
+Held-out patients,Top-512 residual correlation,Coexpr-SVD,GSE207192,11,85,9,0.11761182,0.04907564
+Held-out patients,Top-512 residual correlation,Coexpr-SVD,GSE217245,11,85,9,0.06144455,0.05531644
+Held-out patients,Top-512 residual correlation,Coexpr-SVD,GSE224550,11,85,9,0.16677636,0.04361291
+Held-out patients,Top-512 residual correlation,Coexpr-SVD,GSE230033,1,95,9,0.07846000,0.05342584
+Held-out patients,Top-512 residual correlation,Coexpr-SVD,GSE262072,11,85,9,0.00785818,0.06127048
+Held-out patients,Top-512 residual correlation,Coexpr-SVD,GSE263931,11,85,9,0.00429364,0.06166655
+Held-out patients,Top-512 residual correlation,Coexpr-SVD,GSE266486,10,86,9,0.01828200,0.06011228
+Held-out patients,Top-512 residual correlation,Coexpr-SVD,GSE271915,10,86,9,0.14117700,0.04645728
+Held-out patients,Top-512 residual correlation,Coexpr-SVD,GSE296419,10,86,9,-0.04780900,0.06745573
+Held-out patients,Top-512 residual correlation,Coexpr-SVD,Zenodo14732727,10,86,9,0.01119800,0.06089939
+Held-out patients,Transcriptome-wide correlation,Without language,GSE207192,11,85,9,0.01961545,0.02992918
+Held-out patients,Transcriptome-wide correlation,Without language,GSE217245,11,85,9,0.02198091,0.02966635
+Held-out patients,Transcriptome-wide correlation,Without language,GSE224550,11,85,9,0.04443364,0.02717161
+Held-out patients,Transcriptome-wide correlation,Without language,GSE230033,1,95,9,0.00777000,0.03124534
+Held-out patients,Transcriptome-wide correlation,Without language,GSE262072,11,85,9,0.09038818,0.02206555
+Held-out patients,Transcriptome-wide correlation,Without language,GSE263931,11,85,9,0.00591091,0.03145191
+Held-out patients,Transcriptome-wide correlation,Without language,GSE266486,10,86,9,0.04128500,0.02752145
+Held-out patients,Transcriptome-wide correlation,Without language,GSE271915,10,86,9,0.01014700,0.03098123
+Held-out patients,Transcriptome-wide correlation,Without language,GSE296419,10,86,9,0.02263800,0.02959334
+Held-out patients,Transcriptome-wide correlation,Without language,Zenodo14732727,10,86,9,0.02480900,0.02935212
+Held-out patients,Transcriptome-wide correlation,Coexpr-SVD,GSE207192,11,85,9,-0.00304636,0.04201624
+Held-out patients,Transcriptome-wide correlation,Coexpr-SVD,GSE217245,11,85,9,0.02038636,0.03941261
+Held-out patients,Transcriptome-wide correlation,Coexpr-SVD,GSE224550,11,85,9,0.13858545,0.02627937
+Held-out patients,Transcriptome-wide correlation,Coexpr-SVD,GSE230033,1,95,9,0.10043000,0.03051887
+Held-out patients,Transcriptome-wide correlation,Coexpr-SVD,GSE262072,11,85,9,0.01410636,0.04011038
+Held-out patients,Transcriptome-wide correlation,Coexpr-SVD,GSE263931,11,85,9,0.08321000,0.03243220
+Held-out patients,Transcriptome-wide correlation,Coexpr-SVD,GSE266486,10,86,9,0.01863700,0.03960698
+Held-out patients,Transcriptome-wide correlation,Coexpr-SVD,GSE271915,10,86,9,0.08106500,0.03267054
+Held-out patients,Transcriptome-wide correlation,Coexpr-SVD,GSE296419,10,86,9,-0.06279200,0.04865465
+Held-out patients,Transcriptome-wide correlation,Coexpr-SVD,Zenodo14732727,10,86,9,-0.01548200,0.04339798
+Held-out patients,Top-20 sign agreement,Without language,GSE207192,11,85,9,-0.02727273,-0.00353535
+Held-out patients,Top-20 sign agreement,Without language,GSE217245,11,85,9,0.01363636,-0.00808081
+Held-out patients,Top-20 sign agreement,Without language,GSE224550,11,85,9,0.00454545,-0.00707071
+Held-out patients,Top-20 sign agreement,Without language,GSE230033,1,95,9,0.15000000,-0.02323232
+Held-out patients,Top-20 sign agreement,Without language,GSE262072,11,85,9,0.00000000,-0.00656566
+Held-out patients,Top-20 sign agreement,Without language,GSE263931,11,85,9,-0.05000000,-0.00101010
+Held-out patients,Top-20 sign agreement,Without language,GSE266486,10,86,9,-0.01500000,-0.00489899
+Held-out patients,Top-20 sign agreement,Without language,GSE271915,10,86,9,-0.03500000,-0.00267677
+Held-out patients,Top-20 sign agreement,Without language,GSE296419,10,86,9,-0.05500000,-0.00045455
+Held-out patients,Top-20 sign agreement,Without language,Zenodo14732727,10,86,9,-0.04500000,-0.00156566
+Held-out patients,Top-20 sign agreement,Coexpr-SVD,GSE207192,11,85,9,0.03636364,-0.03722222
+Held-out patients,Top-20 sign agreement,Coexpr-SVD,GSE217245,11,85,9,-0.01818182,-0.03116162
+Held-out patients,Top-20 sign agreement,Coexpr-SVD,GSE224550,11,85,9,0.07272727,-0.04126263
+Held-out patients,Top-20 sign agreement,Coexpr-SVD,GSE230033,1,95,9,-0.10000000,-0.02207071
+Held-out patients,Top-20 sign agreement,Coexpr-SVD,GSE262072,11,85,9,0.00454545,-0.03368687
+Held-out patients,Top-20 sign agreement,Coexpr-SVD,GSE263931,11,85,9,-0.00909091,-0.03217172
+Held-out patients,Top-20 sign agreement,Coexpr-SVD,GSE266486,10,86,9,-0.05500000,-0.02707071
+Held-out patients,Top-20 sign agreement,Coexpr-SVD,GSE271915,10,86,9,0.01500000,-0.03484848
+Held-out patients,Top-20 sign agreement,Coexpr-SVD,GSE296419,10,86,9,-0.19000000,-0.01207071
+Held-out patients,Top-20 sign agreement,Coexpr-SVD,Zenodo14732727,10,86,9,-0.05500000,-0.02707071
+External cohorts,Top-512 residual correlation,Without language,GSE197268,8,88,10,-0.09339750,0.01993858
+External cohorts,Top-512 residual correlation,Without language,GSE210079,8,88,10,0.08237625,0.00236120
+External cohorts,Top-512 residual correlation,Without language,GSE223071,10,86,10,0.19272300,-0.00867347
+External cohorts,Top-512 residual correlation,Without language,GSE235760,8,88,10,0.00682625,0.00991620
+External cohorts,Top-512 residual correlation,Without language,GSE246490,10,86,10,0.01262000,0.00933683
+External cohorts,Top-512 residual correlation,Without language,GSE253352,8,88,10,0.00254125,0.01034470
+External cohorts,Top-512 residual correlation,Without language,GSE261235,10,86,10,-0.02410600,0.01300943
+External cohorts,Top-512 residual correlation,Without language,GSE290722,8,88,10,0.03214000,0.00738483
+External cohorts,Top-512 residual correlation,Without language,GSE294601,9,87,10,-0.12073444,0.02267227
+External cohorts,Top-512 residual correlation,Without language,GSE304878,8,88,10,0.00489500,0.01010933
+External cohorts,Top-512 residual correlation,Without language,GSE324824,9,87,10,0.01010444,0.00958838
+External cohorts,Top-512 residual correlation,Coexpr-SVD,GSE197268,8,88,10,-0.05441125,0.03877793
+External cohorts,Top-512 residual correlation,Coexpr-SVD,GSE210079,8,88,10,0.09654625,0.02368218
+External cohorts,Top-512 residual correlation,Coexpr-SVD,GSE223071,10,86,10,0.02245800,0.03109101
+External cohorts,Top-512 residual correlation,Coexpr-SVD,GSE235760,8,88,10,0.12134125,0.02120268
+External cohorts,Top-512 residual correlation,Coexpr-SVD,GSE246490,10,86,10,-0.00895400,0.03423221
+External cohorts,Top-512 residual correlation,Coexpr-SVD,GSE253352,8,88,10,-0.01942875,0.03527968
+External cohorts,Top-512 residual correlation,Coexpr-SVD,GSE261235,10,86,10,0.00499200,0.03283761
+External cohorts,Top-512 residual correlation,Coexpr-SVD,GSE290722,8,88,10,0.14057500,0.01927931
+External cohorts,Top-512 residual correlation,Coexpr-SVD,GSE294601,9,87,10,-0.11238778,0.04457559
+External cohorts,Top-512 residual correlation,Coexpr-SVD,GSE304878,8,88,10,-0.01209375,0.03454618
+External cohorts,Top-512 residual correlation,Coexpr-SVD,GSE324824,9,87,10,0.15473111,0.01786370
+External cohorts,Transcriptome-wide correlation,Without language,GSE197268,8,88,10,-0.01994750,0.03007364
+External cohorts,Transcriptome-wide correlation,Without language,GSE210079,8,88,10,0.06139250,0.02193964
+External cohorts,Transcriptome-wide correlation,Without language,GSE223071,10,86,10,0.01990800,0.02608809
+External cohorts,Transcriptome-wide correlation,Without language,GSE235760,8,88,10,0.01630250,0.02644864
+External cohorts,Transcriptome-wide correlation,Without language,GSE246490,10,86,10,0.03851700,0.02422719
+External cohorts,Transcriptome-wide correlation,Without language,GSE253352,8,88,10,0.08240250,0.01983864
+External cohorts,Transcriptome-wide correlation,Without language,GSE261235,10,86,10,-0.00585900,0.02866479
+External cohorts,Transcriptome-wide correlation,Without language,GSE290722,8,88,10,0.02966500,0.02511239
+External cohorts,Transcriptome-wide correlation,Without language,GSE294601,9,87,10,0.02365556,0.02571334
+External cohorts,Transcriptome-wide correlation,Without language,GSE304878,8,88,10,0.02680125,0.02539877
+External cohorts,Transcriptome-wide correlation,Without language,GSE324824,9,87,10,0.00795111,0.02728378
+External cohorts,Transcriptome-wide correlation,Coexpr-SVD,GSE197268,8,88,10,0.03851875,0.06784924
+External cohorts,Transcriptome-wide correlation,Coexpr-SVD,GSE210079,8,88,10,0.21912000,0.04978912
+External cohorts,Transcriptome-wide correlation,Coexpr-SVD,GSE223071,10,86,10,0.01933600,0.06976752
+External cohorts,Transcriptome-wide correlation,Coexpr-SVD,GSE235760,8,88,10,0.18042500,0.05365862
+External cohorts,Transcriptome-wide correlation,Coexpr-SVD,GSE246490,10,86,10,-0.00953500,0.07265462
+External cohorts,Transcriptome-wide correlation,Coexpr-SVD,GSE253352,8,88,10,-0.04732375,0.07643349
+External cohorts,Transcriptome-wide correlation,Coexpr-SVD,GSE261235,10,86,10,0.06466700,0.06523442
+External cohorts,Transcriptome-wide correlation,Coexpr-SVD,GSE290722,8,88,10,0.10628250,0.06107287
+External cohorts,Transcriptome-wide correlation,Coexpr-SVD,GSE294601,9,87,10,0.02348778,0.06935234
+External cohorts,Transcriptome-wide correlation,Coexpr-SVD,GSE304878,8,88,10,0.03390625,0.06831049
+External cohorts,Transcriptome-wide correlation,Coexpr-SVD,GSE324824,9,87,10,0.08812667,0.06288845
+External cohorts,Top-20 sign agreement,Without language,GSE197268,8,88,10,-0.06250000,-0.04559722
+External cohorts,Top-20 sign agreement,Without language,GSE210079,8,88,10,0.02500000,-0.05434722
+External cohorts,Top-20 sign agreement,Without language,GSE223071,10,86,10,-0.12000000,-0.03984722
+External cohorts,Top-20 sign agreement,Without language,GSE235760,8,88,10,-0.02500000,-0.04934722
+External cohorts,Top-20 sign agreement,Without language,GSE246490,10,86,10,0.00000000,-0.05184722
+External cohorts,Top-20 sign agreement,Without language,GSE253352,8,88,10,-0.09375000,-0.04247222
+External cohorts,Top-20 sign agreement,Without language,GSE261235,10,86,10,-0.04500000,-0.04734722
+External cohorts,Top-20 sign agreement,Without language,GSE290722,8,88,10,0.00000000,-0.05184722
+External cohorts,Top-20 sign agreement,Without language,GSE294601,9,87,10,-0.08333333,-0.04351389
+External cohorts,Top-20 sign agreement,Without language,GSE304878,8,88,10,-0.07500000,-0.04434722
+External cohorts,Top-20 sign agreement,Without language,GSE324824,9,87,10,-0.03888889,-0.04795833
+External cohorts,Top-20 sign agreement,Coexpr-SVD,GSE197268,8,88,10,-0.05625000,-0.06909722
+External cohorts,Top-20 sign agreement,Coexpr-SVD,GSE210079,8,88,10,-0.03125000,-0.07159722
+External cohorts,Top-20 sign agreement,Coexpr-SVD,GSE223071,10,86,10,-0.18000000,-0.05672222
+External cohorts,Top-20 sign agreement,Coexpr-SVD,GSE235760,8,88,10,-0.01250000,-0.07347222
+External cohorts,Top-20 sign agreement,Coexpr-SVD,GSE246490,10,86,10,0.00500000,-0.07522222
+External cohorts,Top-20 sign agreement,Coexpr-SVD,GSE253352,8,88,10,-0.08750000,-0.06597222
+External cohorts,Top-20 sign agreement,Coexpr-SVD,GSE261235,10,86,10,-0.10000000,-0.06472222
+External cohorts,Top-20 sign agreement,Coexpr-SVD,GSE290722,8,88,10,-0.00625000,-0.07409722
+External cohorts,Top-20 sign agreement,Coexpr-SVD,GSE294601,9,87,10,-0.10555556,-0.06416667
+External cohorts,Top-20 sign agreement,Coexpr-SVD,GSE304878,8,88,10,-0.10625000,-0.06409722
+External cohorts,Top-20 sign agreement,Coexpr-SVD,GSE324824,9,87,10,-0.06666667,-0.06805556
