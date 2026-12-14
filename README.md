@@ -7,6 +7,7 @@ Rongsong Ling, Caihua Zhang, Guanghua Zhou, Gan Xiong, Kang Li, Demeng Chen*, Ma
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](requirements.txt)
+[![Hugging Face Weights](https://img.shields.io/badge/Hugging%20Face-Rongsong%2FCAR--CellGemma-FFD21E.svg)](https://huggingface.co/Rongsong/CAR-CellGemma)
 
 ---
 
@@ -84,10 +85,16 @@ Vector PDFs (TrueType `fonttype=42`, 180 mm double-column width) and 350-DPI PNG
 
 ### 2. Run Single-Pass Continuous Perturbation Inference (Single GPU)
 
-Download the base `CellGemma-E4B` weights from the upstream release and the CAR-CellGemma adapter checkpoint (`lora_adapter/`, `dense_head.safetensors`, `dense_config.json`), then run:
+Pretrained CAR-CellGemma adapter weights (`lora_adapter/`, `dense_head.safetensors`, `dense_config.json`, ~307 MB) are prepared for Hugging Face at [`Rongsong/CAR-CellGemma`](https://huggingface.co/Rongsong/CAR-CellGemma) and load cleanly on top of [`google/cellgemma-e4b`](https://huggingface.co/google/cellgemma-e4b):
 
 ```bash
-python src/inference/predict_perturbation.py   --base-model ./models/cellgemma-e4b   --checkpoint ./checkpoints/car_cellgemma_v3_1   --vocab data/gene_vocab.json   --perturbation "FOXO1 overexpression (CRISPRa/OE)"   --cell-type "CAR_T"   --x-ctrl path/to/baseline_log1p.npy   --x-base path/to/domain_prior_log1p.npy   --out predicted_foxo1_oe.npz
+python src/inference/predict_perturbation.py \
+  --base-model google/cellgemma-e4b \
+  --checkpoint Rongsong/CAR-CellGemma \
+  --perturbation "FOXO1 overexpression (CRISPRa/OE) in human CAR-T cells" \
+  --x-ctrl path/to/baseline_log1p.npy \
+  --x-base path/to/domain_prior_log1p.npy \
+  --out predicted_foxo1_oe.npz
 ```
 
 ### 3. Full Atlas Harmonization, Training & Benchmarking
