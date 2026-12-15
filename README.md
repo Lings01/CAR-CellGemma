@@ -85,7 +85,7 @@ Vector PDFs (TrueType `fonttype=42`, 180 mm double-column width) and 350-DPI PNG
 
 ### 2. Run Single-Pass Continuous Perturbation Inference (Single GPU)
 
-Pretrained CAR-CellGemma adapter weights (`lora_adapter/`, `dense_head.safetensors`, `dense_config.json`, ~307 MB) are prepared for Hugging Face at [`Rongsong/CAR-CellGemma`](https://huggingface.co/Rongsong/CAR-CellGemma) and load cleanly on top of [`google/cellgemma-e4b`](https://huggingface.co/google/cellgemma-e4b):
+Pretrained CAR-CellGemma adapter weights (`lora_adapter/`, `dense_head.safetensors`, `dense_config.json`, ~307 MB) are hosted on Hugging Face at [`Rongsong/CAR-CellGemma`](https://huggingface.co/Rongsong/CAR-CellGemma) and load cleanly on top of [`google/cellgemma-e4b`](https://huggingface.co/google/cellgemma-e4b):
 
 ```bash
 python src/inference/predict_perturbation.py \
